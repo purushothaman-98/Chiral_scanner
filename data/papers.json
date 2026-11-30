@@ -1,8 +1,368 @@
 {
   "schema_version": 1,
   "topic": "chiral phonons",
-  "updated_at": "2026-11-29T12:54:07.418833+00:00",
+  "updated_at": "2026-11-30T14:50:19.725107+00:00",
   "papers": [
+    {
+      "base_arxiv_id": "2611.37172",
+      "current_version": 1,
+      "versioned_arxiv_id": "2611.37172v1",
+      "title": "Exponentially many protected zero modes and spectral universality in Floquet many-body systems",
+      "authors": [
+        "Saptadip Roy",
+        "Arnab Sen"
+      ],
+      "abstract": "We study quasienergy statistics in two-step square-pulse drives of PXP-type chains and a transverse-field Ising chain with three-spin interactions. In all models, interplay between chirality and lattice symmetry protects exponentially many zero-quasienergy modes, while a protected imbalance at $π$ is forbidden. In one class of drives, the Floquet unitary $U$ follows the chiral circular orthogonal ensemble ch-COE($ν_0,0$), where $ν_0$ and $ν_π$ are the chiral imbalances at quasienergies $0$ and $π$. Its eigenphase density depends only on Hilbert-space dimension and the protected-mode count. A spectral edge separates zero modes from the rest of the spectrum, followed by a square-root onset to a constant bulk density. In another class, a dynamical symmetry combines half-period time translation with a unitary $G$ that exchanges the drive steps. The half-period unitary $W=G U_1=U_2 G$ then satisfies $U=W^2$ in the relevant symmetry sector. $W$ follows a generalized ch-COE($ν_0,ν_π$), allowing imbalances at both $0$ and $π$. Depending on the model and sector, $W$ may exchange symmetry blocks of $U$ or preserve a block. In the former case, $U$ retains the ch-COE($ν_0,0$) description. In the latter, squaring $W$ wraps its eigenphases and creates spectral features near zero quasienergy of $U$ that have no static counterpart. If $W$ has protected modes at both $0$ and $π$, the density of $U$ has an edge followed by a second square-root onset. If only one imbalance is nonzero, the edge becomes a plateau at roughly half the bulk density, followed by a square-root onset to the bulk value. We derive both profiles, confirm them numerically, and find level statistics consistent with a superposition of two GOE spectra with overlapping branches. Finally, we realize $U=W^n$ ($n>2$), with $W$ in ch-COE, in a concrete Floquet setup.",
+      "initial_submission_date": "2026-11-27T10:06:57Z",
+      "latest_update_date": "2026-11-27T10:06:57Z",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.stat-mech",
+        "quant-ph"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.37172v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37172v1",
+      "versions_seen": [
+        "2611.37172v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Computational / theoretical",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [
+          "We derive"
+        ],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-11-30T14:50:19.722625+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722625+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2611.37075",
+      "current_version": 1,
+      "versioned_arxiv_id": "2611.37075v1",
+      "title": "Single-Cone Chiral Ising Universality from Quantum Monte Carlo on the Sphere",
+      "authors": [
+        "Yuan Da Liao",
+        "Zi Yang Meng"
+      ],
+      "abstract": "How does a single Dirac cone acquire a mass through spontaneous Ising symmetry breaking? Quantum Monte Carlo (QMC) on the SLAC lattice established a benchmark for this transition, yet spherical spectra on 12 and 24 orbitals yielded markedly smaller inverse correlation-length exponents, $1/ν=0.65$ and $0.79$, respectively. We present, to our knowledge, the first large-scale projector QMC study of single-cone chiral Ising Gross--Neveu--Yukawa criticality on the sphere. Our joint layer updates rebuild the propagator once per imaginary-time layer instead of once per field, reducing the computational burden by a factor of order $N_0$ and enabling simulations with 612 orbitals, 25.5 times the orbital count of the largest spherical exact-diagonalization study. From spherical correlations alone we obtain $1/ν=1.23(7)$, $η_φ=0.37(2)$, and $η_ψ=0.119(12)$. The mass-ratio scaling favors the SLAC estimates over the small-sphere spectral values, and our $1/ν$ agrees with the mixed-correlator bootstrap. Our large-scale spherical QMC results establish an independent numerical benchmark and support a common universality class for the spherical and SLAC realizations.",
+      "initial_submission_date": "2026-11-27T08:35:46Z",
+      "latest_update_date": "2026-11-27T08:35:46Z",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.stat-mech",
+        "quant-ph"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.37075v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.37075v1",
+      "versions_seen": [
+        "2611.37075v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-11-30T14:50:19.722654+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722654+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2611.36666",
+      "current_version": 1,
+      "versioned_arxiv_id": "2611.36666v1",
+      "title": "Non-abelian lattice chiral symmetry from continuous anyon chains",
+      "authors": [
+        "Christian Copetti"
+      ],
+      "abstract": "We construct (1+1)d quantum rotor lattice models with an exact non-abelian chiral symmetry and a tensor-product Hilbert space. Our construction applies the anyon-chain formalism to continuous symmetry categories with nontrivial 't Hooft anomalies. Our models generalize the modified Villain model and descend directly from the categorical input of the anyon chain. We provide evidence that our Hamiltonian flows to the critical Wess--Zumino--Witten model in the continuum limit.",
+      "initial_submission_date": "2026-11-26T21:42:59Z",
+      "latest_update_date": "2026-11-26T21:42:59Z",
+      "categories": [
+        "hep-th",
+        "cond-mat.str-el",
+        "hep-lat"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.36666v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36666v1",
+      "versions_seen": [
+        "2611.36666v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-11-30T14:50:19.722659+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722659+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2611.36029",
+      "current_version": 1,
+      "versioned_arxiv_id": "2611.36029v1",
+      "title": "Topological metamaterial platform for bosonic qubits",
+      "authors": [
+        "D. O. Oriekhov",
+        "Mykola Luhanko",
+        "Genya Crossman",
+        "Guliuxin Jin",
+        "Radoica Draskic",
+        "Eliska Greplova"
+      ],
+      "abstract": "Topologically protected qubits promise easier scaling of quantum devices through lower error rates and resilience to specific types of disorder. At the same time, they are currently harder to engineer in comparison to unprotected qubits. Here, we propose a quantum chip design solution that builds the topological protection bottom up from building blocks that are more accessible to engineer. Specifically, we encode the qubit into the chiral edge modes of a Chern insulator. We propose a quantum-spin-Hall analog built from two complex-conjugate copies of the Hofstadter model in an array of superconducting resonators, encode the logical states in counter-circulating wave packets in the two arrays, and construct a universal gate set -- $X$, $T$, $Z$, Hadamard and a controlled phase -- by optimizing the couplings at the scale of the lattice. The single-qubit gates reach process fidelities of $98.8\\%$ to $99.99\\%$ and the two-qubit controlled-phase gate $82.0\\%$. In each case the error is dominated by leakage out of the computational subspace: conditioned on the excitation remaining in the computational subspace, the gates are accurate to better than $99.99\\%$ for single-qubit gates and to $98.6\\%$ for the two-qubit gate, respectively. We analyze behavior of these gates under disorder and outline pathways for mitigating it in an experimental setting.",
+      "initial_submission_date": "2026-11-26T12:50:36Z",
+      "latest_update_date": "2026-11-26T12:50:36Z",
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.36029v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.36029v1",
+      "versions_seen": [
+        "2611.36029v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-11-30T14:50:19.722662+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722662+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2611.35917",
+      "current_version": 1,
+      "versioned_arxiv_id": "2611.35917v1",
+      "title": "Twist-tunable clapping modes and their tunnelling signatures in bilayer cuprates",
+      "authors": [
+        "Silvia Neri",
+        "Marcel Franz",
+        "Demetrio Vilardi"
+      ],
+      "abstract": "Collective modes of the superconducting order parameter encode its internal structure, but tunnelling spectroscopy offers no clear way to identify them, as bosonic features such as dip--hump structures can also arise from phonons, magnetic resonances or the band structure. Twisted bilayer cuprates near a $45^\\circ$ twist realize a chiral, time-reversal-symmetry-breaking state hosting generalized clapping modes. Computing the tunnelling density of states across this phase, we find that the relative-phase mode and a hybrid amplitude mode remain sharp in-gap excitations pinned just below the pair-breaking edge. The two modes redistribute spectral weight in opposite ways, so their effects partly compensate in the momentum-integrated spectrum, whereas the amplitude mode dominates along the nodal direction. Because the mode energies follow the twist-tunable minigap, the resulting resonances move about three times faster than the minigap itself, and the outer resonance shifts opposite to any feature from an extrinsic boson. This provides a twist-angle test for intrinsic collective modes.",
+      "initial_submission_date": "2026-11-26T11:12:00Z",
+      "latest_update_date": "2026-11-26T11:12:00Z",
+      "categories": [
+        "cond-mat.supr-con"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.35917v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35917v1",
+      "versions_seen": [
+        "2611.35917v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [
+        "phonon"
+      ],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": [
+          "phonon"
+        ]
+      },
+      "first_seen_at": "2026-11-30T14:50:19.722665+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722665+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2611.35459",
+      "current_version": 1,
+      "versioned_arxiv_id": "2611.35459v1",
+      "title": "Metaphotonic structures with strong linear and nonlinear chiral response",
+      "authors": [
+        "Pavel Tonkaev",
+        "Jihae Lee",
+        "Ivan Toftul",
+        "Brijesh Kumar",
+        "Junsuk Rho",
+        "Yuri Kivshar"
+      ],
+      "abstract": "The symmetry of a structure plays a fundamental role in determining its optical response, particularly its interaction with circularly polarized light, with implications for applications ranging from polarization control to enantioselective sensing. Dielectric metasurfaces can enhance chiroptical effects, but most approaches rely on geometrically chiral building blocks that are difficult to design and fabricate. In addition, chiral effects in nonlinear optical structures remain relatively unexplored. Here we show that a suspended, substrate-free membrane metasurface with $C_4$-symmetric apertures, which is only two-dimensionally chiral, becomes three-dimensionally chiral when a thin silicon layer (remaining after incomplete etching) breaks its out-of-plane mirror symmetry. The layer enables hybridization of resonant membrane modes of opposite parity, yielding a large linear circular dichroism observed in experiment. Nonlinear circular dichroism requires only two-dimensional chirality of the structure including its crystal lattice. In the partially etched membrane, the nonlinear response is found to be considerably stronger, with third-harmonic generation under right-circularly polarized excitation enhanced by more than two orders of magnitude compared with an unpatterned film and exceeding that under left-circularly polarized excitation by more than an order of magnitude, corresponding to a nonlinear circular dichroism of up to 0.91. Our results suggest that suspended partially etched membranes can provide a minimal platform for chiral nonlinear photonics, with potential for handedness-selective frequency conversion and compact chiral light sources.",
+      "initial_submission_date": "2026-11-26T03:10:19Z",
+      "latest_update_date": "2026-11-26T03:10:19Z",
+      "categories": [
+        "physics.optics"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.35459v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35459v1",
+      "versions_seen": [
+        "2611.35459v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-11-30T14:50:19.722667+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722667+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2611.35171",
+      "current_version": 1,
+      "versioned_arxiv_id": "2611.35171v1",
+      "title": "Nonlinear phononics through molecular dynamics simulations",
+      "authors": [
+        "Mike Pols",
+        "Nicola A. Spaldin"
+      ],
+      "abstract": "We present a general method for calculating the dynamics of insulating materials that are driven by THz laser pulses. Our method is based on molecular dynamics (MD) simulations in which, in addition to the usual interatomic interactions, the atoms experience and effective force representing their interaction with the laser pulse. As examples, we demonstrate strong infrared (IR) driving in LiNbO$_{3}$, Raman driving in diamond, and circularly polarized driving in SrTiO$_{3}$. We show that the resulting material dynamics capture the nonlinear responses of these systems under strong THz excitation, as well as the influence that temperature has on these processes. Our findings demonstrate that the presented MD-based method is a viable and convenient way to study nonlinear phononics in materials.",
+      "initial_submission_date": "2026-11-25T20:00:53Z",
+      "latest_update_date": "2026-11-25T20:00:53Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.35171v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35171v1",
+      "versions_seen": [
+        "2611.35171v1"
+      ],
+      "preliminary_include": true,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [
+        "nonlinear phononics"
+      ],
+      "matched_keywords": [
+        "nonlinear phononics",
+        "phonon"
+      ],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [
+          "nonlinear phononics"
+        ],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": [
+          "phonon"
+        ]
+      },
+      "first_seen_at": "2026-11-30T14:50:19.722669+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722669+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2611.35083",
+      "current_version": 1,
+      "versioned_arxiv_id": "2611.35083v1",
+      "title": "Flower Orbitals in Graphene: A Heavy-Fermion Lattice from a Gate-Defined Potential",
+      "authors": [
+        "Gerrit Niederhoff",
+        "Benjamin Kilchmann",
+        "Titus Neupert"
+      ],
+      "abstract": "Strongly correlated and topological phases in graphene are frequently engineered through moire superlattices of twisted multilayers. Here we show that monolayer graphene alone, in the presence of a periodic electrostatic potential, is host to flat bands derived from quasibound states of varying orbital angular momentum m. These bands coexist with dispersive Dirac electrons and give rise to a family of strongly interacting models, selected via m: for large m, the effective theory is a Falicov-Kimball model, while for small m a topological heavy-fermion model supports mean-field bands with nonzero Chern numbers. With this tunability, monolayer graphene joins the van der Waals material platforms that can be explored as quantum simulators.",
+      "initial_submission_date": "2026-11-25T19:00:00Z",
+      "latest_update_date": "2026-11-25T19:00:00Z",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.mes-hall"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.35083v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.35083v1",
+      "versions_seen": [
+        "2611.35083v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-11-30T14:50:19.722672+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722672+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
     {
       "base_arxiv_id": "2611.34077",
       "current_version": 1,
@@ -57,7 +417,7 @@
         ]
       },
       "first_seen_at": "2026-11-26T13:29:43.217018+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416699+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722686+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -105,7 +465,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-25T13:49:02.322337+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416729+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722694+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -149,7 +509,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-26T13:29:43.217056+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416735+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722699+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -191,7 +551,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-26T13:29:43.217060+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416740+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722704+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -249,7 +609,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322308+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416744+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722708+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -326,7 +686,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322343+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416752+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722712+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -373,7 +733,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322346+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416757+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722716+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -423,7 +783,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322350+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416762+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722720+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -479,7 +839,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322353+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416767+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722723+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -526,7 +886,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322356+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416771+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722728+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -576,7 +936,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322366+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416775+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722732+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -621,7 +981,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-25T13:49:02.322370+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416779+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722736+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -669,7 +1029,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-25T13:49:02.322373+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416782+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722740+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -721,7 +1081,7 @@
         ]
       },
       "first_seen_at": "2026-11-23T13:57:56.527495+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416787+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722744+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -768,7 +1128,7 @@
         ]
       },
       "first_seen_at": "2026-11-23T13:57:56.527530+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416790+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722748+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -812,7 +1172,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-23T13:57:56.527534+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416794+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722752+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -857,7 +1217,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-20T12:26:36.518055+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416798+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722758+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -925,7 +1285,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-20T12:26:36.518083+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416801+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722762+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -983,7 +1343,7 @@
         ]
       },
       "first_seen_at": "2026-11-20T12:26:36.518088+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416805+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722766+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1028,7 +1388,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-19T12:25:22.215068+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416810+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722769+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1075,7 +1435,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-19T12:25:22.215094+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416814+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722775+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1120,7 +1480,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-19T12:25:22.215099+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416818+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722779+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1168,7 +1528,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-19T12:25:22.215102+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416821+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722783+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1283,7 +1643,7 @@
         ]
       },
       "first_seen_at": "2026-11-18T12:34:54.492383+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416825+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722787+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1330,7 +1690,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-18T12:34:54.492389+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416829+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722791+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1372,7 +1732,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-18T12:34:54.492394+00:00",
-      "last_seen_at": "2026-11-29T12:54:07.416833+00:00",
+      "last_seen_at": "2026-11-30T14:50:19.722794+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
