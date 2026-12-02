@@ -1471,22 +1471,22 @@
       "reason": null
     },
     "2607.26986": {
-      "attempt_count": 7,
-      "last_attempted_at": "2026-11-17T14:44:46.074706+00:00",
-      "status": "unresolved",
-      "reason": "no_conservative_match_or_resolved_affiliation"
+      "attempt_count": 8,
+      "last_attempted_at": "2026-12-02T14:33:00.505474+00:00",
+      "status": "error",
+      "reason": "service_error:http_403:https://export.arxiv.org/api/query"
     }
   },
   "schema_version": 2,
-  "last_run_at": "2026-12-01T07:49:54.020903+00:00",
-  "selected": 0,
+  "last_run_at": "2026-12-02T14:33:00.715749+00:00",
+  "selected": 1,
   "succeeded": 0,
   "unresolved": 0,
-  "errors": 0,
+  "errors": 1,
   "runner_status": "success",
   "runner_exit_code": 0,
   "runner_event": "schedule",
-  "runner_commit": "6ff2cc63c88b77a273d1619f4ef46dc9109df1be",
-  "runner_recorded_at": "2026-12-01T07:49:54.076680+00:00",
-  "runner_log_tail": "{\n  \"selected\": 0,\n  \"succeeded\": 0,\n  \"unresolved\": 0,\n  \"errors\": 0\n}\n"
+  "runner_commit": "79b51bafda40f8fadc401d67e3e87fc635a8b00b",
+  "runner_recorded_at": "2026-12-02T14:33:00.799182+00:00",
+  "runner_log_tail": "{\n  \"selected\": 1,\n  \"succeeded\": 0,\n  \"unresolved\": 0,\n  \"errors\": 1\n}\n::warning::All selected affiliation lookups failed. Retry diagnostics were written and will be committed.\n"
 }
