@@ -1,8 +1,647 @@
 {
   "schema_version": 1,
   "topic": "chiral phonons",
-  "updated_at": "2026-11-30T14:50:19.725107+00:00",
+  "updated_at": "2026-12-03T03:23:27.118988+00:00",
   "papers": [
+    {
+      "base_arxiv_id": "2612.03365",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.03365v1",
+      "title": "Charge-density-wave-induced Dzyaloshinskii--Moriya exchange in the presence of superconductivity",
+      "authors": [
+        "Siqi Shao"
+      ],
+      "abstract": "Charge-density-wave (CDW) order couples magnetic modes separated by its ordering wave vector, opening additional channels of electron-mediated exchange. We investigate the resulting Dzyaloshinskii--Moriya (DM) exchange and its modification by coexisting singlet superconductivity in a Rashba lattice model with self-consistent superconducting and CDW order. In the weak-CDW limit, the CDW-induced sideband DM exchange is linear in the CDW amplitude, whereas the leading correction to the diagonal channel is quadratic. Superconductivity strongly suppresses the sideband exchange while the CDW amplitude changes only modestly; a comparison at fixed CDW amplitude identifies the direct effect of pairing on electronic propagation as the dominant mechanism. At finite CDW amplitude, the sideband exchange reverses sign over a momentum--temperature region that is enlarged relative to the smaller negative region of the linear-CDW response. Separating normal and anomalous propagation reveals opposing contributions, with the anomalous channel dominating inside the reversal window. These results identify singlet pairing as a mechanism for changing the strength and chiral preference of CDW-mediated magnetic exchange while charge order remains largely intact.",
+      "initial_submission_date": "2026-12-02T08:09:45Z",
+      "latest_update_date": "2026-12-02T08:09:45Z",
+      "categories": [
+        "cond-mat.supr-con",
+        "cond-mat.str-el"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.03365v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.03365v1",
+      "versions_seen": [
+        "2612.03365v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-03T03:23:27.117405+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117405+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.02760",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.02760v1",
+      "title": "Spatially resolved photoluminescence and binding-configuration heterogeneity of aryl-functionalized (7,5) single-walled carbon nanotubes",
+      "authors": [
+        "F. Maksimov",
+        "T. Yin",
+        "Z. Huang",
+        "A. Chernov"
+      ],
+      "abstract": "Covalent $sp^3$ functionalization of semiconducting single-walled carbon nanotubes (SWCNTs) with aryl groups creates localized exciton traps that red-shift and brighten near-infrared (NIR) photoluminescence (PL). However, functionalization degree and binding configuration vary across nanotubes, while ensemble spectra suffer from overlap among defect bands, dark-exciton phonon sidebands ($X_1$), and chirality co-species. Here, we combine room-temperature scanning micro-PL ($μ$-PL) mapping with constrained pseudo-Voigt decomposition to resolve local heterogeneity in 4-nitrophenyl-functionalized, polymer-sorted (7,5) SWCNTs on gold. Relative to the (7,5) $E_{11}$ transition (median 1047--1050 nm), we resolve two spatially decoupled defect bands, $E_{11}^*$ (median $ΔE = 144$ meV; 10--90% range 130--157 meV) and $E_{11}^{**}$ ($ΔE = 186$ meV; 173--201 meV), arising from distinct aryl binding configurations. Spatial correlation separates these states from a band at 1129--1148 nm and its $X_1$ sideband ($\\sim$1306 nm, $ΔE \\approx 139$ meV), assigned to minority (7,6) co-species. Comparison with a pristine (7,5) reference shows that 47% of $E_{11}^*$ shifts overlap the intrinsic $X_1$ window (130--145 meV)---requiring an intensity threshold ($S_{\\mathrm{fit}}^*/S_{E_{11}} > 0.15$) to confirm functionalization---whereas $E_{11}^{**}$ avoids this window as a robust covalent marker. Multi-parameter screening (chirality purity, configuration selectivity, linewidth, and sideband-corrected defect-to-$E_{11}$ ratio, $R_{\\mathrm{corr}}$) classifies four emission regimes and isolates a diffraction-limited (7,5) emitter on gold at 1197.8 nm ($\\mathrm{FWHM} = 25$ meV, $R_{\\mathrm{corr}}^* \\approx 4.6$, defect fraction $\\approx 82\\%$). This framework links local binding configuration to exciton trapping in NIR quantum emitters.",
+      "initial_submission_date": "2026-12-01T20:57:48Z",
+      "latest_update_date": "2026-12-01T20:57:48Z",
+      "categories": [
+        "physics.optics",
+        "cond-mat.mes-hall"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.02760v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02760v1",
+      "versions_seen": [
+        "2612.02760v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [
+        "phonon"
+      ],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": [
+          "phonon"
+        ]
+      },
+      "first_seen_at": "2026-12-03T03:23:27.117429+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117429+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.02589",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.02589v1",
+      "title": "Quantum geometry pinch points from electronic chirality reconstruction of quadratic band touchings and application to Mn$_3$Si$_2$Te$_6$",
+      "authors": [
+        "Miao Li",
+        "Arnab Seth",
+        "Itamar Kimchi"
+      ],
+      "abstract": "We study the reconstruction of a quadratic band touching (QBT) on a $p$-orbital triangular lattice model with imaginary chiral hopping $h_0$. The chirality pattern has a three-site unit cell which breaks $C_6$ rotational symmetry to $C_3$ and is motivated by spin-orbit coupling to the ordered moments in the magnetic chalcogenide Mn$_3$Si$_2$Te$_6$. As expected, the trigonal symmetry reconstructs the QBT into 3+1 Dirac cones with gaps opened by the time-reversal breaking. However, here we find that while the QBT reconstruction occurs at order $h_0$, the Dirac gap is suppressed to cubic order $h_0^3$. Such a hierarchy of scales, which can also arise in other settings, produces sharply peaked features which we refer to as ``pinch points'' in the quantum geometric tensor. We compute the anomalous Hall conductivity, orbital magnetization, magnetic circular dichroism, and longitudinal optical conductivity, finding unusual nonmonotonic behavior produced by the quantum geometry pinch points. We comment on applications including to the unusual colossal magnetoresistance of Mn$_3$Si$_2$Te$_6$ and to bilayer and $n$-layer rhombohedral graphene.",
+      "initial_submission_date": "2026-12-01T19:00:06Z",
+      "latest_update_date": "2026-12-01T19:00:06Z",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.mes-hall",
+        "cond-mat.mtrl-sci"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.02589v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.02589v1",
+      "versions_seen": [
+        "2612.02589v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Computational / theoretical",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [
+          "We compute"
+        ],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-03T03:23:27.117432+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117432+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.01581",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.01581v1",
+      "title": "Frustration-driven spontaneous Chern insulator on a honeycomb magnet",
+      "authors": [
+        "Kaushal Kumar Kesharpu",
+        "Alvaro Ferraz",
+        "Evgenii A. Kochetov"
+      ],
+      "abstract": "We show that strong electron correlations and magnetic frustration can spontaneously stabilize a Chern insulator on a honeycomb lattice. Next-nearest-neighbor antiferromagnetic exchange ($J'$) frustrates the nearest-neighbor ($J$) collinear Néel order and favors spiral spin order, while strong on-site repulsion in the large-$U$ limit can fractionalize the electrons into charge and spin degrees of freedom. When these fractionalized quasiparticles hop through the coplanar, counter-rotating spiral spin textures, they acquire a valley-contrasting Berry phase that opens a bulk topological gap with quantized Chern number $|C| = 1$ and chiral edge states. Minimizing the ground-state energy shows that magnetic frustration locks the spiral ordering wavevector $\\vec{Q}_{\\text{min}}$ into these topological regimes, providing an interaction-driven route to Chern insulators in frustrated honeycomb magnets.",
+      "initial_submission_date": "2026-12-01T11:33:02Z",
+      "latest_update_date": "2026-12-01T11:33:02Z",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.mes-hall",
+        "cond-mat.mtrl-sci"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.01581v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.01581v1",
+      "versions_seen": [
+        "2612.01581v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-03T03:23:27.117435+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117435+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.00812",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.00812v1",
+      "title": "Raman Spectroscopy of Layered Metal Chalcophosphates: From Structural Signatures to Quantum Phenomena",
+      "authors": [
+        "Rahul Rao",
+        "Ruth Pachter",
+        "Thuc T. Mai",
+        "Michael A. Susner"
+      ],
+      "abstract": "Two-dimensional (2D) layered metal chalcophosphates (MCPs) host diverse correlated and ferroic phenomena including magnetic ordering, ferroelectricity, and strong spin-lattice coupling. Their distinct crystal structures and tunable compositions govern structure-property relationships that are highly sensitive to lattice symmetry and interlayer interactions. Raman spectroscopy has emerged as a primary tool for probing these lattice dynamics, structural phase behaviors, and emergent many-body excitations. However, despite rapid growth in experimental and theoretical studies, a consolidated spectroscopic reference is missing. This review provides a systematic overview of Raman scattering in 2D MCPs by integrating experimental observations with first-principles and symmetry-based analyses. We first establish the foundational vibrational fingerprints of the MCP family using group theory-based mode analysis, benchmarking characteristic Raman signatures against structural symmetry. Next, we discuss how polarized and low frequency Raman spectroscopy elucidate layer-dependent behaviors, stacking configurations, atomic substitution effects, and strain-induced phonon renormalization. We place particular emphasis on temperature- and pressure-dependent Raman studies that reveal emergent quantum phenomena, such as spin-phonon and magnon-phonon coupling, structural instabilities, and ferroelectric ordering. Finally, we address current experimental challenges, including sample stability in the ultrathin limit, and outline future opportunities for advanced Raman methodologies to accelerate 2D MCP-based optoelectronic, ferroic, and spintronic technologies.",
+      "initial_submission_date": "2026-12-01T03:04:18Z",
+      "latest_update_date": "2026-12-01T03:04:18Z",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "physics.optics"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.00812v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.00812v1",
+      "versions_seen": [
+        "2612.00812v1"
+      ],
+      "preliminary_include": true,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Review / perspective",
+      "detected_materials_or_systems": [
+        "ferroelectric"
+      ],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [
+        "phonon"
+      ],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": [
+          "phonon"
+        ]
+      },
+      "first_seen_at": "2026-12-03T03:23:27.117437+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117437+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2611.41167",
+      "current_version": 1,
+      "versioned_arxiv_id": "2611.41167v1",
+      "title": "Holographic p-wave magnetism: finite-wavevector order and odd-parity electron spectra",
+      "authors": [
+        "Wen-Yu Wen"
+      ],
+      "abstract": "We construct a finite-density gauge/gravity model in which a neutral spin triplet orders at nonzero wavevector and generates an odd-parity electronic spin response. A momentum-dependent double-trace deformation favors finite-wavevector order, while a probe Dirac doublet determines the retarded self-energy of a hybridized electron band. For one set of couplings, the source-free circular branch emerges at $T_N/μ=0.2880$ and $Q_N/μ=0.8767$ and has lower grand potential than the normal state at all sampled temperatures. The longitudinal laboratory-frame spectra obey $A_s(ω,k)=A_{-s}(ω,-k)$, even in the presence of dissipation. Near onset, numerical exponents of $0.4997$, $0.5008$ and $1.0001$ for the condensate, static exchange and representative spin polarization confirm distinct square-root and linear onsets, the latter consistent with vector chirality. At $T=0.649T_N$, the Hermitian spin-mixing scale at zero generalized momentum changes from $0.0445μ$ to $0.0707μ$ between $ω/μ=-0.2$ and $0.2$; dispersive ridges persist across the Fermi level. A separate exact lattice benchmark explains the coexistence of reconstruction, a spin node and gapless bands. The result links spontaneous finite-wavevector order to a dynamical odd-parity electron self-energy within a probe-limit model. It captures qualitative features of EuSi, but neither establishes global magnetic stability nor reproduces its material-specific reconstruction energies or transport.",
+      "initial_submission_date": "2026-11-30T13:29:53Z",
+      "latest_update_date": "2026-11-30T13:29:53Z",
+      "categories": [
+        "cond-mat.str-el",
+        "hep-th"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.41167v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41167v1",
+      "versions_seen": [
+        "2611.41167v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-03T03:23:27.117438+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117438+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2611.41166",
+      "current_version": 1,
+      "versioned_arxiv_id": "2611.41166v1",
+      "title": "Non-equilibrium dynamics of fractionalization in a fractal spin liquid",
+      "authors": [
+        "Shi Feng",
+        "Johannes Knolle",
+        "Willian M. H. Natori"
+      ],
+      "abstract": "Nonstandard geometry reshapes both the nature of fractionalized quantum matter and how it can be observed. We show that the Kitaev model on a dual Sierpinski gasket supports a gapless chiral spin liquid, and its fractionalization and topology can be revealed via quench dynamics starting from simple product states. Destructive interference on the fractal lattice prevents flux-bound zero modes' hybridization, preserving the topology of fractionalized Majorana fermions despite initial states' extensive self-generated gauge-flux disorder. Products of chiral three-spin states can therefore access the chiral topology without resolving many of the fluxes or preparing the many-body ground state. The fractal geometry and the initial states' definite total spin parity yield a closed parton representation of corner-spin correlations, revealing sharp chiral edge dynamics and the long-time memory from Majorana corner modes. These complementary signatures connect the topology of fractionalization in fractal spin liquids to experimentally accessible spin dynamics from trivial initial states.",
+      "initial_submission_date": "2026-11-30T13:29:33Z",
+      "latest_update_date": "2026-11-30T13:29:33Z",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.dis-nn",
+        "quant-ph"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.41166v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41166v1",
+      "versions_seen": [
+        "2611.41166v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-03T03:23:27.117440+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117440+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2611.41153",
+      "current_version": 1,
+      "versioned_arxiv_id": "2611.41153v1",
+      "title": "Chirality from rutile crystals",
+      "authors": [
+        "Samsia Mamoudou Taganga",
+        "Jean Milengezi",
+        "Safari Amisi",
+        "Eric Bousquet"
+      ],
+      "abstract": "We study from first-principles calculations the possible connectivity between the reported enantiomorphic $P4_12_12$ and $P4_32_12$ chiral phases and the hypothetical achiral reference rutile phase of the SnF$_2$ and TeO$_2$ crystals. We show that the chiral phase can be explained through an unstable phonon of the rutile phase from the Z zone boundary point. Several other instabilities are identified and a phase diagram of the different low symmetry phases that can be reached is built. We then analyze whether the presence of a lone pair is an important key point to stabilize the chiral phases in the rutile phase by comparing the series SnO$_2$, GeF$_2$, GeO$_2$, PbCl$_2$, PbF$_2$, PbO$_2$ and SeO$_2$. We found that the lone pair is a necessary but not sufficient parameter to stabilize the chiral phase and that there is a competition between the electronic and the elastic stability that emerges from a pseudo Jahn-Teller effect.",
+      "initial_submission_date": "2026-11-30T13:21:57Z",
+      "latest_update_date": "2026-11-30T13:21:57Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.41153v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41153v1",
+      "versions_seen": [
+        "2611.41153v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [
+        "phonon"
+      ],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": [
+          "phonon"
+        ]
+      },
+      "first_seen_at": "2026-12-03T03:23:27.117442+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117442+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2611.41128",
+      "current_version": 1,
+      "versioned_arxiv_id": "2611.41128v1",
+      "title": "Chirality-induced spin and orbital Rashba-Edelstein effects in twisted van der Waals materials",
+      "authors": [
+        "Sebastian Perez-Patricio",
+        "Zhiren He",
+        "Roxana Mitzaye Del Castillo Vazquez",
+        "Jagoda Slawinska"
+      ],
+      "abstract": "Van der Waals materials provide ways to control spin-momentum locking and charge-to-spin conversion via crystal symmetry. Using group theory analysis and Slater-Koster calculations, we show that twisted bilayers host unexpected spin textures, including symmetry-protected parallel spin-momentum locking along high-symmetry lines, independent of twist angle and constituent materials. We further demonstrate an unconventional Rashba-Edelstein effect (REE), with spin accumulation parallel to the charge current that changes sign upon reversing the twist angle, reflecting the change in chirality and resembling chirality-induced spin selectivity. The orbital REE exhibits similar magnitude and energy dependence, extending the recently proposed chirality-induced orbital selectivity to twisted materials. Density functional theory calculations for representative bilayers, including AgI and WSe$_2$, support our findings across different Bravais lattices. These results establish twisting as a means to realize chirality-dependent spin and orbital responses in van der Waals materials.",
+      "initial_submission_date": "2026-11-30T13:05:31Z",
+      "latest_update_date": "2026-11-30T13:05:31Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.41128v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41128v1",
+      "versions_seen": [
+        "2611.41128v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-03T03:23:27.117444+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117444+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2611.41036",
+      "current_version": 1,
+      "versioned_arxiv_id": "2611.41036v1",
+      "title": "Dissipation fingerprints of chiral topological superconductors",
+      "authors": [
+        "Hailong Li",
+        "Qing Yan",
+        "Hua Jiang",
+        "X. C. Xie"
+      ],
+      "abstract": "Chiral topological superconductors (TSCs) in two dimensions are predicted to host chiral Majorana edge modes, yet their unambiguous experimental identification remains a major challenge. The half-quantized electrical conductance plateau was long considered a potential signature, but recent findings that trivial phases can mimic this behavior have cast doubt on its validity. Here, we show that spatially resolved energy dissipation serves as a robust fingerprint to resolve this ambiguity. Contrary to conventional superconductors where dissipation arises from vortex motion, we demonstrate that even static vortices in chiral TSCs induce measurable edge-state dissipation via inelastic scattering with vortex core states. By analyzing hybrid quantum anomalous Hall--TSC junctions, we find that while phases with Chern numbers $N=0, 1, 2$ all exhibit identical half-quantized electrical conductance, they present distinct spatial dissipation profiles that can help identify the chiral Majorana modes. As a complementary consistency check, we show that the intrinsic transverse thermal Hall response remains quantized in an ideal chiral-edge geometry. Together, our results establish dissipation imaging as a conceptually distinct approach to probing chiral topological superconductivity.",
+      "initial_submission_date": "2026-11-30T12:26:09Z",
+      "latest_update_date": "2026-11-30T12:26:09Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.41036v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.41036v1",
+      "versions_seen": [
+        "2611.41036v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-03T03:23:27.117446+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117446+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2611.40187",
+      "current_version": 1,
+      "versioned_arxiv_id": "2611.40187v1",
+      "title": "Observation of Chiral Lasing from Monoclinic Resonant Metasurfaces",
+      "authors": [
+        "Zhuang Li",
+        "Ivan Toftul",
+        "Yangjian Cai",
+        "Xianyu Ao",
+        "Yuri Kivshar"
+      ],
+      "abstract": "We observe chiral lasing from monoclinic lattices of achiral dielectric pillars placed on a slab. Shearing the lattice breaks its in-plane mirror symmetries and sets the handedness, while preserving twofold rotational symmetry. The lattice dimerization folds guided modes into the light cone and sets their quality factor without changing the handedness. The twofold symmetry keeps a bound state in the continuum (BIC) at the $Γ$ point, and its band inherits handedness from the bright mode coupled to it. We employ this novel approach for chiral metaphotonics to demonstrate experimentally lasing action with two opposite handedness and large degrees of circular polarization (0.88 and 0.96) originated from BIC band and bright mode, respectively.",
+      "initial_submission_date": "2026-11-30T00:12:05Z",
+      "latest_update_date": "2026-11-30T00:12:05Z",
+      "categories": [
+        "physics.optics"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.40187v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.40187v1",
+      "versions_seen": [
+        "2611.40187v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Experimental",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [
+          "We observe"
+        ],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-03T03:23:27.117447+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117447+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2611.39789",
+      "current_version": 1,
+      "versioned_arxiv_id": "2611.39789v1",
+      "title": "Chiral phonon induced electron anomalous Hall effect in monolayer transition metal Dichalcogenides",
+      "authors": [
+        "Ka-San Mak",
+        "Jia-Xing Zhang",
+        "Wei Chen"
+      ],
+      "abstract": "We study the chiral phonon induced electron anomalous Hall effect in monolayer transition metal Dichalcogenides with hole doping in this work. The chiral phonon has been observed in this system in experiment previously. The electron Hamiltonian of the system breaks inversion symmetry but preserves time reversal symmetry. The strong spin-orbit coupling in the valence band results in spin polarization in each valley and spin-valley locking. We show that though the intrinsic electron anomalous Hall effect vanishes in this system due to the time reversal symmetry of the electron Hamiltonian, the extrinsic contribution to the anomalous Hall conductivity due to chiral phonon scatterings with the electrons is finite because the chiral phonon breaks time reversal symmetry in the system. We studied both the deformation potential and vector potential couplings of the chiral phonon and electrons and showed that the anomalous charge Hall effect due to deformation potential coupling in the two valleys cancel each other in the system. However, the total anomalous charge Hall effect of the two valleys due to vector potential coupling is finite. Besides, the inversion symmetry breaking in the system also results in significant valley Hall effect which includes both intrinsic and extrinsic contribution and in turn leads to spin Hall effect due to the spin-valley locking.",
+      "initial_submission_date": "2026-11-29T15:48:37Z",
+      "latest_update_date": "2026-11-29T15:48:37Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.str-el"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.39789v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.39789v1",
+      "versions_seen": [
+        "2611.39789v1"
+      ],
+      "preliminary_include": true,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [
+        "transition metal dichalcogenide"
+      ],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [
+        "chiral phonon"
+      ],
+      "matched_keywords": [
+        "chiral phonon",
+        "phonon"
+      ],
+      "classification_evidence": {
+        "primary_terms": [
+          "chiral phonon"
+        ],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": [
+          "phonon"
+        ]
+      },
+      "first_seen_at": "2026-12-03T03:23:27.117449+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117449+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2611.39385",
+      "current_version": 1,
+      "versioned_arxiv_id": "2611.39385v1",
+      "title": "Exploring anomalous Floquet-Anderson insulators with ultracold atoms in optical lattices",
+      "authors": [
+        "Johannes Arceri",
+        "Moritz Hornung",
+        "Dizhou Xie",
+        "Christoph Braun",
+        "Monika Aidelsburger"
+      ],
+      "abstract": "In two-dimensional static systems, a key signature of topological robustness is quantized edge transport in the presence of disorder. Crucially, the latter relies on the existence of at least one delocalized bulk state. Therefore, disorder-driven Anderson localization of an entire band and a non-trivial Chern number are mutually exclusive. Beyond the static paradigm of the bulk-boundary correspondence, periodic Hamiltonian engineering grants access to anomalous Floquet topological insulators, which host topologically protected edge states despite a seemingly trivial bulk. In such a scenario, the coexistence of chiral edge modes and Anderson localization has been predicted in a genuinely out-of-equilibrium phase known as the anomalous Floquet-Anderson insulator. Despite considerable theoretical efforts, no experimental realization has been reported to date on any platform. Here, we leverage real-space detection of atomic wave packet dynamics in the bulk of driven optical honeycomb lattices and in proximity to a topological interface to reveal signatures of an anomalous Floquet-Anderson insulating phase. In the anomalous Floquet regime, we observe a non-monotonic dependence of bulk expansion on the disorder strength, with a minimum at intermediate disorder that coexists with chiral edge transport and is absent in conventional Haldane systems realized in the same lattice. Scanning the drive parameters across this regime, we find that the contrast of this non-monotonic behavior is correlated with the spectral properties of the clean Floquet band structure. Our results lay the groundwork for further experimental investigations of anomalous Floquet-Anderson insulators, including future realizations in the strongly correlated regime.",
+      "initial_submission_date": "2026-11-29T06:20:29Z",
+      "latest_update_date": "2026-11-29T06:20:29Z",
+      "categories": [
+        "cond-mat.quant-gas",
+        "cond-mat.dis-nn",
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.39385v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.39385v1",
+      "versions_seen": [
+        "2611.39385v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Experimental",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [
+        "topological insulator"
+      ],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [
+          "we observe"
+        ],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-03T03:23:27.117451+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117451+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2611.38432",
+      "current_version": 1,
+      "versioned_arxiv_id": "2611.38432v1",
+      "title": "A graph-theoretic Chern rule for gapped twin singular flat bands",
+      "authors": [
+        "Xiaoting Zhou",
+        "Arun Bansil"
+      ],
+      "abstract": "Nearly flat Chern bands, which can host fractional Chern insulators, may be obtained by gapping the band touchings of singular flat bands, but their Chern numbers are usually determined numerically. Line graphs of subdivided bipartite lattices host twin singular flat bands. On the star lattice and its square analog we prove that the Chern number of a gapped twin is the clique chirality it selects, which follows directly from three real-space features defined for any regular root graph. Tuning a hopping ratio through a triple point reverses the Chern number of one twin only, at fixed time-reversal breaking, and switches one-way edge channels on and off. Our study thus turns band topology into a design strategy for molecular frameworks and synthetic lattices.",
+      "initial_submission_date": "2026-11-28T02:05:46Z",
+      "latest_update_date": "2026-11-28T02:05:46Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.38432v1",
+      "pdf_url": "https://arxiv.org/pdf/2611.38432v1",
+      "versions_seen": [
+        "2611.38432v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-03T03:23:27.117453+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117453+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
     {
       "base_arxiv_id": "2611.37172",
       "current_version": 1,
@@ -44,7 +683,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722625+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722625+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117464+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -87,7 +726,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722654+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722654+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117470+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -129,7 +768,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722659+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722659+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117473+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -175,7 +814,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722662+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722662+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117477+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -221,7 +860,7 @@
         ]
       },
       "first_seen_at": "2026-11-30T14:50:19.722665+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722665+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117480+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -266,7 +905,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722667+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722667+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117483+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -316,7 +955,7 @@
         ]
       },
       "first_seen_at": "2026-11-30T14:50:19.722669+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722669+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117486+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -359,7 +998,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722672+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722672+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117489+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -417,7 +1056,7 @@
         ]
       },
       "first_seen_at": "2026-11-26T13:29:43.217018+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722686+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117493+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -465,7 +1104,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-25T13:49:02.322337+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722694+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117497+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -509,7 +1148,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-26T13:29:43.217056+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722699+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117512+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -551,7 +1190,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-26T13:29:43.217060+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722704+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117517+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -609,7 +1248,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322308+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722708+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117520+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -686,7 +1325,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322343+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722712+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117523+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -733,7 +1372,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322346+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722716+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117527+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -783,7 +1422,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322350+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722720+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117530+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -839,7 +1478,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322353+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722723+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117533+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -886,7 +1525,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322356+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722728+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117536+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -936,7 +1575,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322366+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722732+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117538+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -981,7 +1620,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-25T13:49:02.322370+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722736+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117541+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1029,7 +1668,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-25T13:49:02.322373+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722740+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117544+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1081,7 +1720,7 @@
         ]
       },
       "first_seen_at": "2026-11-23T13:57:56.527495+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722744+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117547+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1128,7 +1767,7 @@
         ]
       },
       "first_seen_at": "2026-11-23T13:57:56.527530+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722748+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117550+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1172,7 +1811,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-23T13:57:56.527534+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722752+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117553+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1217,7 +1856,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-20T12:26:36.518055+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722758+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117556+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1285,7 +1924,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-20T12:26:36.518083+00:00",
-      "last_seen_at": "2026-11-30T14:50:19.722762+00:00",
+      "last_seen_at": "2026-12-03T03:23:27.117559+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
