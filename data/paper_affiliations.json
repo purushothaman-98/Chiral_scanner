@@ -13295,6 +13295,42 @@
         "OpenAlex",
         "arXiv"
       ]
+    },
+    "2605.08490": {
+      "paper_id": "2605.08490",
+      "paper_version": 2,
+      "title": "Antiferro-Chiral Phonons in $\\mathcal{P}\\mathcal{T}$-Symmetric Antiferromagnets",
+      "doi": null,
+      "metadata_work_id": "https://openalex.org/W7160941893",
+      "openalex_work_id": "https://openalex.org/W7160941893",
+      "metadata_provider": "OpenAlex",
+      "match_method": "openalex_arxiv_url",
+      "match_score": 0.99,
+      "author_scope": "first_and_corresponding",
+      "authors": [
+        {
+          "paper_author_name": "Das, Sanjib Kumar",
+          "name": "Das, Sanjib Kumar",
+          "openalex_author_id": "https://openalex.org/A5135993530",
+          "orcid": null,
+          "author_position": "first",
+          "is_corresponding": false,
+          "author_roles": [
+            "first"
+          ],
+          "institution_ids": [
+            "openalex:I86501945"
+          ],
+          "affiliation_labels": [
+            "Department of Physics and Astronomy, University of Delaware, Newark, Delaware 19716, USA"
+          ]
+        }
+      ],
+      "enriched_at": "2026-12-06T14:36:04.051633+00:00",
+      "sources": [
+        "OpenAlex",
+        "arXiv"
+      ]
     }
   },
   "unresolved": {
@@ -13302,19 +13338,13 @@
       "paper_id": "2607.01841",
       "title": "Quantifying angular momentum of coherently driven circular phonons",
       "reason": "no_conservative_match_or_resolved_affiliation",
-      "last_attempted_at": "2026-11-22T13:30:02.590537+00:00"
-    },
-    "2605.08490": {
-      "paper_id": "2605.08490",
-      "title": "Antiferro-Chiral Phonons in $\\mathcal{P}\\mathcal{T}$-Symmetric Antiferromagnets",
-      "reason": "no_conservative_match_or_resolved_affiliation",
-      "last_attempted_at": "2026-11-22T13:30:11.416027+00:00"
+      "last_attempted_at": "2026-12-06T14:35:52.279178+00:00"
     },
     "2605.01678": {
       "paper_id": "2605.01678",
       "title": "Generalized continuum theory of phonon angular momentum in crystals",
       "reason": "no_conservative_match_or_resolved_affiliation",
-      "last_attempted_at": "2026-11-22T13:30:15.331982+00:00"
+      "last_attempted_at": "2026-12-06T14:36:04.051907+00:00"
     },
     "2604.10231": {
       "paper_id": "2604.10231",
@@ -13421,9 +13451,9 @@
   },
   "schema_version": 2,
   "description": "Paper-specific first-author and explicitly identified corresponding-author affiliations from arXiv/OpenAlex/Crossref/ROR; uncertain identities remain unresolved.",
-  "generated_at": "2026-12-05T23:22:08.458258+00:00",
+  "generated_at": "2026-12-06T14:36:08.922383+00:00",
   "eligible_field_papers": 246,
-  "resolved_papers": 226,
-  "unresolved_papers": 20,
+  "resolved_papers": 227,
+  "unresolved_papers": 19,
   "author_scope": "first_and_corresponding"
 }
