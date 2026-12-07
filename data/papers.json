@@ -1,8 +1,109 @@
 {
   "schema_version": 1,
   "topic": "chiral phonons",
-  "updated_at": "2026-12-06T12:50:12.124497+00:00",
+  "updated_at": "2026-12-07T14:35:39.458873+00:00",
   "papers": [
+    {
+      "base_arxiv_id": "2612.04511",
+      "current_version": 2,
+      "versioned_arxiv_id": "2612.04511v2",
+      "title": "Two-dimensional coherent spectroscopy for nonlinear magnetophononic dynamics",
+      "authors": [
+        "B. Demazure",
+        "G. S. Uhrig",
+        "B. Normand"
+      ],
+      "abstract": "The ultrafast control of collective phenomena in quantum magnetic materials is a goal on the roadmap for quantum information processing. One route to this goal is magnetophononics, which combines coherent driving of the lattice by ultrashort THz laser pulses with the intrinsic spin-lattice coupling to create a nonequilibrium magnetic response. Pump-probe calculations show that this response consists of composite modes with hybrid phononic-magnetic character and multiple overlapping nonlinear combinations of these at both low and high frequencies. Two-dimensional coherent spectroscopy (2DCS) provides a universal approach to separating and analyzing high-order nonlinear response functions. We apply 2DCS to a minimal magnetophononic model by performing pump-pump-probe calculations at all time delays. The resulting complete map of the intrinsic nonlinear dynamics includes second-order peaks at the sum and difference frequencies of the hybrid excitations and the characteristic third-order response functions of 2DCS, which appear as 2-, 4-, and 6-peak clusters. The composite nature of the magnetophononic excitations is demonstrated by peak elongation and antidiagonal streak features that are most pronounced in the rephasing (echo) peak cluster, and reflect the availability of elementary magnetic excitations over a continuous range of frequencies. An additional level of nonlinearity is provided by applying strong driving electric fields, which cause a uniformly negative feedback that suppresses the peak and streak intensities below the conventional (perturbative) field-scaling. We illustrate the manifestation of peaks and streaks in the nonlinear THz response of a real quantum magnet by computing the 2DCS spectrum for a model of the spin-Peierls material CuGeO$_3$, finding extremely extended antidiagonal and diagonal streaks that are consequences of the high triplon bandwidth in this system.",
+      "initial_submission_date": "2026-12-02T19:00:06Z",
+      "latest_update_date": "2026-12-04T14:28:09Z",
+      "categories": [
+        "cond-mat.str-el"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.04511v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.04511v2",
+      "versions_seen": [
+        "2612.04511v1",
+        "2612.04511v2"
+      ],
+      "preliminary_include": true,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Review / perspective",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [
+        "magnetophononics"
+      ],
+      "matched_keywords": [
+        "magnetophononics",
+        "phonon"
+      ],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [
+          "magnetophononics"
+        ],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": [
+          "phonon"
+        ]
+      },
+      "first_seen_at": "2026-12-04T04:56:41.417628+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457333+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.04503",
+      "current_version": 2,
+      "versioned_arxiv_id": "2612.04503v2",
+      "title": "Two-dimensional Coherent Spectroscopy of Composite Collective Excitations",
+      "authors": [
+        "B. Demazure",
+        "G. S. Uhrig",
+        "B. Normand"
+      ],
+      "abstract": "Two-dimensional coherent spectroscopy (2DCS) offers a uniquely powerful means of unlocking the nonlinear response of a system. One route to the ultrafast control of collective excitations in quantum materials is by coherent THz driving of lattice modes (phonons), whose intrinsic coupling to the electronic and magnetic degrees of freedom creates hybridized composite excitations. Focusing on phonon-driven nonequilibrium quantum magnetism, we show that the composite nature of these nonlinear ``magnetophononic'' excitations is reflected in 2DCS spectra by the presence of diagonal streak features. Their origin lies in decomposition of such excitations into their elementary constituents, which are available over a continuous range of energies. To stress the ubiquity of 2DCS streaks as the fingerprint of intrinsic continuum dynamics, which goes far beyond conventional disorder interpretations, we compute 2DCS spectra for the spin-Peierls chain material CuGeO$_3$.",
+      "initial_submission_date": "2026-12-02T19:00:04Z",
+      "latest_update_date": "2026-12-04T14:25:50Z",
+      "categories": [
+        "cond-mat.str-el"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.04503v2",
+      "pdf_url": "https://arxiv.org/pdf/2612.04503v2",
+      "versions_seen": [
+        "2612.04503v1",
+        "2612.04503v2"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Computational / theoretical",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [
+        "phonon"
+      ],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [
+          "we compute"
+        ],
+        "false_positive_terms": [],
+        "lattice_anchors": [
+          "phonon"
+        ]
+      },
+      "first_seen_at": "2026-12-04T04:56:41.417631+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457360+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
     {
       "base_arxiv_id": "2612.05974",
       "current_version": 1,
@@ -45,7 +146,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417584+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122764+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457368+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -99,7 +200,7 @@
         ]
       },
       "first_seen_at": "2026-12-04T04:56:41.417613+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122792+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457372+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -147,7 +248,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417618+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122799+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457376+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -194,7 +295,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417623+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122804+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457379+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -236,106 +337,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417626+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122810+00:00",
-      "ai_decision": null,
-      "ai_fingerprint": null
-    },
-    {
-      "base_arxiv_id": "2612.04511",
-      "current_version": 1,
-      "versioned_arxiv_id": "2612.04511v1",
-      "title": "Two-dimensional coherent spectroscopy for nonlinear magnetophononic dynamics",
-      "authors": [
-        "B. Demazure",
-        "G. S. Uhrig",
-        "B. Normand"
-      ],
-      "abstract": "The ultrafast control of collective phenomena in quantum magnetic materials is a goal on the roadmap for quantum information processing. One route to this goal is magnetophononics, which combines coherent driving of the lattice by ultrashort THz laser pulses with the intrinsic spin-lattice coupling to create a nonequilibrium magnetic response. Pump-probe calculations show that this response consists of composite modes with hybrid phononic-magnetic character and multiple overlapping nonlinear combinations of these at both low and high frequencies. Two-dimensional coherent spectroscopy (2DCS) provides a universal approach to separating and analyzing high-order nonlinear response functions. We apply 2DCS to a minimal magnetophononic model by performing pump-pump-probe calculations at all time delays. The resulting complete map of the intrinsic nonlinear dynamics includes second-order peaks at the sum and difference frequencies of the hybrid excitations and the characteristic third-order response functions of 2DCS, which appear as 2-, 4-, and 6-peak clusters. The composite nature of the magnetophononic excitations is demonstrated by peak elongation and antidiagonal streak features that are most pronounced in the rephasing (echo) peak cluster, and reflect the availability of elementary magnetic excitations over a continuous range of frequencies. An additional level of nonlinearity is provided by applying strong driving electric fields, which cause a uniformly negative feedback that suppresses the peak and streak intensities below the conventional (perturbative) field-scaling. We illustrate the manifestation of peaks and streaks in the nonlinear THz response of a real quantum magnet by computing the 2DCS spectrum for a model of the spin-Peierls material CuGeO$_3$, finding extremely extended antidiagonal and diagonal streaks that are consequences of the high triplon bandwidth in this system.",
-      "initial_submission_date": "2026-12-02T19:00:06Z",
-      "latest_update_date": "2026-12-02T19:00:06Z",
-      "categories": [
-        "cond-mat.str-el"
-      ],
-      "abstract_url": "https://arxiv.org/abs/2612.04511v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.04511v1",
-      "versions_seen": [
-        "2612.04511v1"
-      ],
-      "preliminary_include": true,
-      "preliminary_research_type": "Unclassified",
-      "preliminary_paper_nature": "Review / perspective",
-      "detected_materials_or_systems": [],
-      "detected_experimental_methods": [],
-      "detected_computational_methods": [],
-      "detected_physical_properties": [
-        "magnetophononics"
-      ],
-      "matched_keywords": [
-        "magnetophononics",
-        "phonon"
-      ],
-      "classification_evidence": {
-        "primary_terms": [],
-        "related_terms": [
-          "magnetophononics"
-        ],
-        "author_experimental_actions": [],
-        "author_computational_actions": [],
-        "false_positive_terms": [],
-        "lattice_anchors": [
-          "phonon"
-        ]
-      },
-      "first_seen_at": "2026-12-04T04:56:41.417628+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122814+00:00",
-      "ai_decision": null,
-      "ai_fingerprint": null
-    },
-    {
-      "base_arxiv_id": "2612.04503",
-      "current_version": 1,
-      "versioned_arxiv_id": "2612.04503v1",
-      "title": "Two-dimensional Coherent Spectroscopy of Composite Collective Excitations",
-      "authors": [
-        "B. Demazure",
-        "G. S. Uhrig",
-        "B. Normand"
-      ],
-      "abstract": "Two-dimensional coherent spectroscopy (2DCS) offers a uniquely powerful means of unlocking the nonlinear response of a system. One route to the ultrafast control of collective excitations in quantum materials is by coherent THz driving of lattice modes (phonons), whose intrinsic coupling to the electronic and magnetic degrees of freedom creates hybridized composite excitations. Focusing on phonon-driven nonequilibrium quantum magnetism, we show that the composite nature of these nonlinear ``magnetophononic'' excitations is reflected in 2DCS spectra by the presence of diagonal streak features. Their origin lies in decomposition of such excitations into their elementary constituents, which are available over a continuous range of energies. To stress the ubiquity of 2DCS streaks as the fingerprint of intrinsic continuum dynamics, which goes far beyond conventional disorder interpretations, we compute 2DCS spectra for the spin-Peierls chain material CuGeO$_3$.",
-      "initial_submission_date": "2026-12-02T19:00:04Z",
-      "latest_update_date": "2026-12-02T19:00:04Z",
-      "categories": [
-        "cond-mat.str-el"
-      ],
-      "abstract_url": "https://arxiv.org/abs/2612.04503v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.04503v1",
-      "versions_seen": [
-        "2612.04503v1"
-      ],
-      "preliminary_include": false,
-      "preliminary_research_type": "Computational / theoretical",
-      "preliminary_paper_nature": "Original research",
-      "detected_materials_or_systems": [],
-      "detected_experimental_methods": [],
-      "detected_computational_methods": [],
-      "detected_physical_properties": [],
-      "matched_keywords": [
-        "phonon"
-      ],
-      "classification_evidence": {
-        "primary_terms": [],
-        "related_terms": [],
-        "author_experimental_actions": [],
-        "author_computational_actions": [
-          "we compute"
-        ],
-        "false_positive_terms": [],
-        "lattice_anchors": [
-          "phonon"
-        ]
-      },
-      "first_seen_at": "2026-12-04T04:56:41.417631+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122819+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457382+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -379,7 +381,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417633+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122823+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457386+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -420,7 +422,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117405+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122827+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457389+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -468,7 +470,7 @@
         ]
       },
       "first_seen_at": "2026-12-03T03:23:27.117429+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122831+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457392+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -514,7 +516,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117432+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122836+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457395+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -558,7 +560,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117435+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122840+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457398+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -608,7 +610,7 @@
         ]
       },
       "first_seen_at": "2026-12-03T03:23:27.117437+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122844+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457401+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -649,7 +651,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117438+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122849+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457404+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -693,7 +695,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117440+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122853+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457408+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -740,7 +742,7 @@
         ]
       },
       "first_seen_at": "2026-12-03T03:23:27.117442+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122857+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457411+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -783,7 +785,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117444+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122864+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457414+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -826,7 +828,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117446+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122868+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457417+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -872,7 +874,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117447+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122872+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457419+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -926,7 +928,7 @@
         ]
       },
       "first_seen_at": "2026-12-03T03:23:27.117449+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122877+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457422+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -977,7 +979,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117451+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122881+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457425+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1018,7 +1020,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117453+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122885+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457428+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1063,7 +1065,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722625+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122889+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457431+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1106,7 +1108,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722654+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122894+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457434+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1148,7 +1150,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722659+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122898+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457436+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1194,7 +1196,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722662+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122903+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457439+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1240,7 +1242,7 @@
         ]
       },
       "first_seen_at": "2026-11-30T14:50:19.722665+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122907+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457442+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1285,7 +1287,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722667+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122912+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457445+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1335,7 +1337,7 @@
         ]
       },
       "first_seen_at": "2026-11-30T14:50:19.722669+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122916+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457448+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1378,7 +1380,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722672+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122920+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457451+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1436,7 +1438,7 @@
         ]
       },
       "first_seen_at": "2026-11-26T13:29:43.217018+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122925+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457453+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1484,7 +1486,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-25T13:49:02.322337+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122930+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457456+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1528,7 +1530,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-26T13:29:43.217056+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122934+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457459+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1570,7 +1572,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-26T13:29:43.217060+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122939+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457462+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1628,7 +1630,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322308+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122943+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457465+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1705,7 +1707,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322343+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122950+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457468+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1752,7 +1754,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322346+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122955+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457470+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1802,7 +1804,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322350+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122959+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457473+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1858,7 +1860,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322353+00:00",
-      "last_seen_at": "2026-12-06T12:50:12.122963+00:00",
+      "last_seen_at": "2026-12-07T14:35:39.457476+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
