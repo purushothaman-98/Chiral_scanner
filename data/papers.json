@@ -1,8 +1,636 @@
 {
   "schema_version": 1,
   "topic": "chiral phonons",
-  "updated_at": "2026-12-07T14:35:39.458873+00:00",
+  "updated_at": "2026-12-08T15:07:53.798601+00:00",
   "papers": [
+    {
+      "base_arxiv_id": "2612.10997",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.10997v1",
+      "title": "Chirality and Diameter Selection in Peptide Nanotubes Arising from Microscopic Lattice Shear",
+      "authors": [
+        "Li Deng",
+        "Yanting Wang"
+      ],
+      "abstract": "Chiral peptide assemblies evolve from narrow twisted ribbons through wider helical ribbons into closed nanotubes, while the molecular origin of the width-dependent topology has remained unidentified. Here we develop a nonlocal geometric-compatibility theory that derives a continuum free energy functional for an anisotropic supramolecular assembly directly from the discrete packing of peptide building blocks. A microscopic lattice shear angle gamma couples the macroscopic curvature kappa and torsion Omega into a single geometric mismatch, Delta = kappa * sin(gamma)- Omega * cos(gamma). The resulting local bending-torsion energy scales linearly with the ribbon width W, while bending-torsion dispersion and stretching terms scale as W^3 and W^5, respectively. The theory predicts that orthogonal packing cannot activate curvature, whereas shear breaks the curvature-inversion symmetry and selects the macroscopic handedness through the sign law sgn kappa^* = sgn(sin(2*gamma)). In the wide-ribbon limit, geometric compatibility locks the macroscopic pitch angle to the molecular shear angle, theta_pitch = gamma, and yields analytical expressions for the tube radius and pitch, thereby predicting a characteristic terminal diameter for peptide nanotubes. The theory further predicts a transient pitch overshoot near the twisted-to-helical transition. Quantitative agreement with published peptide nanotubes, amphiphilic nanoribbons, and macroscopic strips data supports the framework, which inverts naturally: mesoscopic morphology becomes a probe of otherwise inaccessible molecular packing and interaction parameters.",
+      "initial_submission_date": "2026-12-07T12:55:26Z",
+      "latest_update_date": "2026-12-07T12:55:26Z",
+      "categories": [
+        "cond-mat.soft"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.10997v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10997v1",
+      "versions_seen": [
+        "2612.10997v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-08T15:07:53.796848+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796848+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.10983",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.10983v1",
+      "title": "Arbitrary Rotational Symmetry and High-Order van Hove Saddles in Three-Band Models",
+      "authors": [
+        "Dongxiang Zhou",
+        "Luyang Wang"
+      ],
+      "abstract": "The order of rotational symmetry on a periodic lattice is restricted to $N=1,2,3,4$ or $6$. However, other orders may emerge in low-energy effective models. Here, we construct two-dimensional three-band models with pseudospin--momentum coupling that can realize an arbitrary discrete rotational symmetry $C_N$. Two angular momentum algebras, spin-1 and spin-1/2, are chosen from the $\\mathfrak{su}(3)$ algebra. They share a Gell-Mann generator that rotates the two pseudospins through different angles. These rotations, together with the momentum windings of the couplings, determine the $C_N$ symmetry of the model. For every $N\\geq 3$, an isolated middle band has a van Hove singularity with density of states $ρ(E)\\propto |E|^{2/N-1}$. We examine in particular the fivefold case, which requires only terms up to second order in momentum. Physical quantities including the energy spectrum, Berry curvature, and dielectric function are shown to exhibit fivefold rotational symmetry. A lattice regularization with short-range hopping within and between three-site square-lattice cells reproduces the continuum Hamiltonian through quadratic order near the zone center and yields a fifth-order van Hove saddle. A quartic mass yields continuum lower-band Chern numbers $C_-=0,-1,4$. We also derive the full topological phase diagram for the lattice and identify the corresponding chiral edge modes in the strip spectrum. Our work paves the way for realizing arbitrary $C_N$ symmetry in the low-energy bands of periodic lattices and for engineering high-order van Hove singularities by tailoring interorbital hopping.",
+      "initial_submission_date": "2026-12-07T12:45:13Z",
+      "latest_update_date": "2026-12-07T12:45:13Z",
+      "categories": [
+        "cond-mat.mtrl-sci",
+        "cond-mat.mes-hall"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.10983v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10983v1",
+      "versions_seen": [
+        "2612.10983v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-08T15:07:53.796871+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796871+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.10871",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.10871v1",
+      "title": "Chiral orbital exchange interactions: theory of spin, orbital, and mixed Dzyaloshinskii-Moriya responses",
+      "authors": [
+        "Joan Pérez-Alemany",
+        "Yuriy Mokrousov"
+      ],
+      "abstract": "The Dzyaloshinskii--Moriya interaction (DMI) is usually formulated as a chiral gradient energy of a spin texture. In orbitally active materials, the orbital angular momentum can form a texture of its own that need not be locked to the spin. A electronic theory is presented in which the orbital direction, $\\mathbf{m}$, and the spin direction, $\\mathbf{n}$, enter as independent exchange fields of one grand potential. A mixed DMI tensor $D_{ij,a}$ $-$ the chiral coupling $δm_i\\partial_jδn_a$ between the two fields, is identified. It admits a closed Bloch formula, and is a component of a Berry three-form on the space of the two fields and the crystal momentum. For two spirals of orbital and spin order, the spin--orbit coupling (SOC) fixes their relative phase, and the mixed DMI adds a chirality--dependent lag. In a square-lattice $t_{2g}$ model, the mixed DMI arises where the Fermi level cuts bands hybridized by inversion breaking and transverse SOC and, for comparable orbital and spin exchange, exceeds the spin DMI. A picture of the chiral couplings between orbital and spin textures is important for disentangling the effects of spin and orbital dynamics in magnetically complex systems.",
+      "initial_submission_date": "2026-12-07T11:32:30Z",
+      "latest_update_date": "2026-12-07T11:32:30Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.10871v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10871v1",
+      "versions_seen": [
+        "2612.10871v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-08T15:07:53.796876+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796876+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.10787",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.10787v1",
+      "title": "High-fidelity dynamic tomographic volumetric printing and sacrificial overprinting",
+      "authors": [
+        "Seyyed Kaveh Hedayati",
+        "Hossein Safari",
+        "Anjana Sri Sai",
+        "Roozbeh Salajeghe",
+        "Javier Lopez Navas",
+        "Jon Spangenberg",
+        "Jeppe Revall Frisvad",
+        "Wei Yan",
+        "Kristoffer Almdal",
+        "Aminul Islam"
+      ],
+      "abstract": "Refractive-index (RI) evolution during photopolymerization alters light propagation in tomographic volumetric additive manufacturing (TVAM). Here, a computational framework characterizes this evolving optical response and incorporates it into dynamic projection design. A photopolymerization simulator calibrated against conversion measurements is coupled with wavelength-dependent RI characterization to predict time-resolved three-dimensional RI fields. Simulated shadowgraphs capture the principal experimental features and establish temporal correspondence between simulation and printing. These fields guide nonlinear ray tracing and optimization of angle- and time-dependent projections, yielding free-form structures with mean absolute surface deviations down to 60 $μ$m. The nonlinear ray tracing framework is extended to sacrificial-template volumetric overprinting (SOVAM), which defines fine internal features independently of tomographic dose contrast. Dissolvable templates fabricated by liquid crystal display printing are mechanically aligned by an integrated cap and notch, without engineered support baths or rheology modifiers, while projections account for template-induced refraction. Templates with 150 $μ$m nominal walls yield continuous, curved lattice channels with section-averaged widths of 186-295 $μ$m, three to five times narrower than those produced by direct TVAM on the same platform. Complex cavities, helical channels, imprinted surface textures, and handling of soft prints demonstrate further capabilities. This approach combines rapid volumetric fabrication with the fine internal feature definition of layer-by-layer printing.",
+      "initial_submission_date": "2026-12-07T10:29:28Z",
+      "latest_update_date": "2026-12-07T10:29:28Z",
+      "categories": [
+        "physics.optics"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.10787v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10787v1",
+      "versions_seen": [
+        "2612.10787v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-08T15:07:53.796879+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796879+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.10369",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.10369v1",
+      "title": "Ultrafast X-ray tracking of terahertz-driven phonon-polaritons",
+      "authors": [
+        "N. Kida",
+        "T. Togashi",
+        "Y. Ikemoto"
+      ],
+      "abstract": "Resonant driving of collective modes with strong terahertz electric fields offers a route to ultrafast control of material properties. Yet how the underlying microscopic lattice dynamics govern macroscopic functional responses remains poorly understood. Here we resolve terahertz-driven structural dynamics in the prototypical ferroelectric LiNbO3 by subcycle X-ray diffraction using 10-fs hard X-ray free-electron laser pulses. We observe a transient lattice deformation along the polar axis, yielding an effective converse piezoelectric coefficient of approximately 1 pm/V, together with a coherent phonon-polariton oscillation at 1.7 THz with a decay time of 1.6 ps. Complementary near-infrared and ultraviolet transmission measurements reveal effective electro-optic coefficients exceeding their static counterparts by more than an order of magnitude, suggesting a substantial contribution from the teraherz-driven phonon-polariton. By combining X-ray diffraction and ultrafast second-harmonic generation measurements, we further quantify the effective electrostriction coefficient, revealing a marked departure from static polarization-lattice coupling. Our findings establish a quantitative connection between microscopic collective lattice dynamics and macroscopic functional responses in ferroelectrics, highlighting the role of phonon-polaritons in ultrafast material control.",
+      "initial_submission_date": "2026-12-07T05:25:57Z",
+      "latest_update_date": "2026-12-07T05:25:57Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.10369v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10369v1",
+      "versions_seen": [
+        "2612.10369v1"
+      ],
+      "preliminary_include": true,
+      "preliminary_research_type": "Experimental",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [
+        "LiNbO3",
+        "ferroelectric"
+      ],
+      "detected_experimental_methods": [
+        "terahertz",
+        "THz",
+        "X-ray diffraction"
+      ],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [
+        "phonon"
+      ],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [
+          "We observe"
+        ],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": [
+          "phonon"
+        ]
+      },
+      "first_seen_at": "2026-12-08T15:07:53.796882+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796882+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.10253",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.10253v1",
+      "title": "Lattice-Strain-Induced Magnetoresistance from Decohering Quantum Geometry",
+      "authors": [
+        "Ping Ma",
+        "Yu Miao",
+        "Yubo Su",
+        "Yongzuo Wang",
+        "Yanqing Feng",
+        "Ke Li",
+        "Xian-Peng Zhang",
+        "Wanxiang Feng",
+        "Cunxu Gao"
+      ],
+      "abstract": "Magnetoresistance provides a fundamental probe of the interplay between magnetism and charge transport and underpins modern spintronic technologies. Most anisotropic magnetoresistance effects originate from the coupling of magnetization with charge current, electron spin, or orbital angular momentum. Here, we report a previously unexplored lattice-strain-induced magnetoresistance arising from the coupling between magnetization and a non-magnetic lattice degree of freedom. In epitaxial ferromagnetic Fe85Mn15 and Fe50Co50 films, the magnetoresistance evolves systematically with thickness-dependent lattice strain, while its characteristic angular dependence is determined by the coupling between magnetization and strain, in excellent agreement with phenomenological vector-order theory. Microscopically, we identify decohering quantum geometry as the underlying mechanism, whereby impurity scattering induces quantum decoherence of strain-generated Rashba spin-orbit coupling in the presence of an exchange field. Our results establish lattice strain as a non-magnetic degree of freedom for generating magnetoresistance and reveal a quantum-geometric mechanism that connects lattice deformation, magnetism, and charge transport.",
+      "initial_submission_date": "2026-12-07T03:15:08Z",
+      "latest_update_date": "2026-12-07T03:15:08Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.10253v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10253v1",
+      "versions_seen": [
+        "2612.10253v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-08T15:07:53.796885+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796885+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.10180",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.10180v1",
+      "title": "Onsager ladders, taste-splitting mass and domain wall in Hamiltonian staggered fermions",
+      "authors": [
+        "Tatsuhiro Misumi",
+        "Tetsuya Onogi",
+        "Tatsuya Yamaoka"
+      ],
+      "abstract": "Hamiltonian staggered fermions in $d+1$ spacetime dimensions possess exactly conserved charges, called Onsager charges, which generate the Onsager algebra $\\mathrm{\\textbf{Ons}}\\,d$ on the lattice. We study the symmetries generated by these charges and their 't Hooft anomalies for $d=2,3,4$, both in the bulk and on the boundary created by domain walls. We first classify all the bilinear mass terms within a unit cell according to their commutation relations with the Onsager charges and the discrete lattice symmetries. We then introduce domain walls using a one-link mass with a kink profile and uncover a nested structure, which we call the Onsager ladder. The surviving Onsager charges and discrete symmetries act on the boundary modes in the same way as those of a genuine $(d-1)+1$-dimensional staggered fermion system generating $\\mathrm{\\textbf{Ons}}\\, (d-1)$. We show that the symmetries and 't Hooft anomalies of the lower-dimensional system, including their order on the lattice, are reproduced on the domain wall. In particular, the chiral symmetries on the boundaries are generated by charges that remain exactly conserved even at finite lattice size, in contrast to conventional domain-wall fermions. These symmetries and anomalies are therefore emanant rather than emergent. Finally, we show that two taste-splitting two-link masses combined with a four-link mass with a kink profile yield a single Weyl fermion on the $3+1$-dimensional domain wall of the $4+1$-dimensional system, as far as the modes at zero momentum along the wall are concerned.",
+      "initial_submission_date": "2026-12-07T01:48:21Z",
+      "latest_update_date": "2026-12-07T01:48:21Z",
+      "categories": [
+        "hep-lat",
+        "cond-mat.str-el",
+        "hep-th"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.10180v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.10180v1",
+      "versions_seen": [
+        "2612.10180v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-08T15:07:53.796888+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796888+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2611.39789",
+      "current_version": 2,
+      "versioned_arxiv_id": "2611.39789v2",
+      "title": "Chiral phonon induced electron anomalous Hall effect in monolayer transition metal Dichalcogenides",
+      "authors": [
+        "Ka-San Mak",
+        "Jia-Xing Zhang",
+        "Wei Chen"
+      ],
+      "abstract": "We study the chiral phonon induced electron anomalous Hall effect in monolayer transition metal Dichalcogenides with hole doping in this work. The chiral phonon has been observed in this system in experiment previously. The electron Hamiltonian of the system breaks inversion symmetry but preserves time reversal symmetry. The strong spin-orbit coupling in the valence band results in spin polarization in each valley and spin-valley locking. We show that though the intrinsic electron anomalous Hall effect vanishes in this system due to the time reversal symmetry of the electron Hamiltonian, the extrinsic contribution to the anomalous Hall conductivity due to chiral phonon scatterings with the electrons is finite because the chiral phonon breaks time reversal symmetry in the system. We studied both the deformation potential and vector potential couplings of the chiral phonon and electrons and showed that the anomalous charge Hall effect due to deformation potential coupling in the two valleys cancel each other in the system. However, the total anomalous charge Hall effect of the two valleys due to vector potential coupling is finite. Besides, the inversion symmetry breaking in the system also results in significant valley Hall effect which includes both intrinsic and extrinsic contribution and in turn leads to spin Hall effect due to the spin-valley locking.",
+      "initial_submission_date": "2026-11-29T15:48:37Z",
+      "latest_update_date": "2026-12-06T13:07:12Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.str-el"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.39789v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.39789v2",
+      "versions_seen": [
+        "2611.39789v1",
+        "2611.39789v2"
+      ],
+      "preliminary_include": true,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [
+        "transition metal dichalcogenide"
+      ],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [
+        "chiral phonon"
+      ],
+      "matched_keywords": [
+        "chiral phonon",
+        "phonon"
+      ],
+      "classification_evidence": {
+        "primary_terms": [
+          "chiral phonon"
+        ],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": [
+          "phonon"
+        ]
+      },
+      "first_seen_at": "2026-12-03T03:23:27.117449+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796901+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.09703",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.09703v1",
+      "title": "Magnon topology in dice-lattice Kitaev magnets: Flat-band constraints and distinct transverse responses",
+      "authors": [
+        "Houlin Li",
+        "Zhongfu Hou",
+        "Qiang Luo"
+      ],
+      "abstract": "Flat bands in topological magnon systems have attracted interest, yet their exchange conditions and transport signatures remain less understood. The dice lattice, with inequivalent hub and rim sites, provides a natural setting to investigate both. Using linear spin-wave theory, we study the [111]-polarized dice-lattice $J$--$K$--$Γ$--$Γ'$ model and identify five Chern sectors, one hosting a dispersive middle band with Chern number $-3$. A determinant analysis shows that an exactly flat middle band requires normal-hopping or anomalous-pairing cancellation, both enforcing band contacts and precluding spectral isolation. Despite these contacts, hopping cancellation yields a flat band with a well-defined Chern number of $+1$. These two cancellation mechanisms also have distinct transport consequences: pairing cancellation eliminates both thermal Hall and conventional spin Nernst responses, whereas only the latter must vanish upon hopping cancellation. The spin Nernst coefficient touches or crosses zero depending on the exchange path. Our results reveal how lattice interference governs magnon topology, flat-band formation, and transverse heat and spin transport.",
+      "initial_submission_date": "2026-12-06T13:06:26Z",
+      "latest_update_date": "2026-12-06T13:06:26Z",
+      "categories": [
+        "cond-mat.str-el"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.09703v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.09703v1",
+      "versions_seen": [
+        "2612.09703v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-08T15:07:53.796905+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796905+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.09611",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.09611v1",
+      "title": "True Chiral Phonons in Two Dimensions: Helicity Textures and Thermal Responses",
+      "authors": [
+        "Chenxin Sun",
+        "Shengpu Huang",
+        "Jing Fan",
+        "Dong-Hui Xu",
+        "Rui Wang",
+        "Da-Shuai Ma"
+      ],
+      "abstract": "Circular polarization does not establish true phonon chirality in two-dimensional (2D) crystals, where conventional planar rotations yield zero helicity. Here, we classify phonon helicity across all 80 layer groups under time-reversal symmetry and derive selection rules for the phonon thermal Edelstein tensor. Our results show that finite helicity requires in-plane angular momentum generated by phase-shifted in-plane and out-of-plane atomic displacements. Inversion and horizontal mirror or glide symmetries forbid helicity in 46 groups, whereas the remaining 34 support nodeless s-wave textures in 17 chiral layers and even-parity $d$-, $g$-, and $i$-wave textures in 17 nonchiral layers. While in-plane thermal responses reflect these helicity symmetries, low-symmetry helicity-forbidden layers can still sustain sizable out-of-plane angular momentum, revealing a decoupling between microscopic helicity and macroscopic transport. First-principles calculations on six real 2D materials validate all predicted textures and thermal responses. Our framework provides rigorous symmetry guidelines for probing true chiral lattice waves and harnessing phonon angular momentum in nonmagnetic 2D quantum devices.",
+      "initial_submission_date": "2026-12-06T10:51:12Z",
+      "latest_update_date": "2026-12-06T10:51:12Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.09611v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.09611v1",
+      "versions_seen": [
+        "2612.09611v1"
+      ],
+      "preliminary_include": true,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [
+        "chiral phonon",
+        "chiral phonons",
+        "phonon chirality",
+        "phonon angular momentum",
+        "phonon helicity"
+      ],
+      "matched_keywords": [
+        "chiral phonon",
+        "chiral phonons",
+        "phonon chirality",
+        "phonon angular momentum",
+        "phonon helicity",
+        "phonon",
+        "atomic displacement"
+      ],
+      "classification_evidence": {
+        "primary_terms": [
+          "chiral phonon",
+          "chiral phonons",
+          "phonon chirality",
+          "phonon angular momentum",
+          "phonon helicity"
+        ],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": [
+          "phonon",
+          "atomic displacement"
+        ]
+      },
+      "first_seen_at": "2026-12-08T15:07:53.796908+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796908+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.08969",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.08969v1",
+      "title": "Entropic and thermoelastic reorganization across strain-driven chirality inversion in skyrmion textures",
+      "authors": [
+        "Bastian Castorene",
+        "Martin HvE Groves",
+        "Francisco J. Peña",
+        "Tomás A. Escalante-Varela",
+        "Gonzalo dos Santos",
+        "H. Diego Rosales",
+        "F. A. Gómez Albarracín",
+        "Eduardo Bringa",
+        "Patricio Vargas"
+      ],
+      "abstract": "We investigate the macroscopic thermodynamic signatures of strain-driven chirality inversion in a chiral Kagome magnet. Using spin-lattice and Monte Carlo simulations, we show that tensile strain induces a localized entropy enhancement that closely tracks the topological crossover from skyrmion to antiskyrmion and umbrella-like textures. The specific heat resolves this entropic gain into a single ridge of enhanced response that follows the crossover and shifts to higher temperatures as the tensile strain increases, indicating that it originates from strong configurational reweighting rather than trivial thermal broadening. Additionally, the free-energy curvature reveals an entropically renormalized thermoelastic stiffness, causing the mechanical hierarchy of distinct strain sectors to invert with temperature. Ultimately, our results demonstrate that bulk thermodynamics provides a highly sensitive, practical probe for emergent strain-driven thermoelasticity and topological reorganization in chiral magnetic systems.",
+      "initial_submission_date": "2026-12-05T15:25:46Z",
+      "latest_update_date": "2026-12-05T15:25:46Z",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.mes-hall",
+        "quant-ph"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.08969v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08969v1",
+      "versions_seen": [
+        "2612.08969v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-08T15:07:53.796911+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796911+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2611.37172",
+      "current_version": 2,
+      "versioned_arxiv_id": "2611.37172v2",
+      "title": "Exponentially many protected zero modes and spectral universality in Floquet many-body systems",
+      "authors": [
+        "Saptadip Roy",
+        "Arnab Sen"
+      ],
+      "abstract": "We investigate how chiral symmetry shapes quasienergy statistics in periodically driven PXP-type chains and a transverse-field Ising chain with three-spin interactions under two-step square-pulse drives. In all models, chirality and a lattice symmetry protect exponentially many zero-quasienergy modes of the Floquet unitary $U$, while forbidding a protected imbalance at $π$. One class of drives follows the chiral circular orthogonal ensemble, $\\mathrm{ch\\text{-}COE}(ν_0,0)$, where $ν_0$ and $ν_π$ denote the chiral imbalances at eigenphases $0$ and $π$. Its eigenphase density is determined solely by the Hilbert-space dimension and protected-mode count, exhibiting a spectral edge followed by a square-root onset toward a uniform bulk. Richer behavior arises when a dynamical symmetry combines half-period time translation with a unitary operation $G$ exchanging the drive steps. The resulting half-period unitary $W=GU_1=U_2G$ satisfies $U=W^2$ after an appropriate sector-dependent phase choice and follows a generalized $\\mathrm{ch\\text{-}COE}(ν_0,ν_π)$, allowing protected modes at both eigenphases. Within the same model, $W$ can exchange symmetry blocks of $U$ or preserve a block. The former retains the ordinary ch-COE description; the latter produces quasienergy wrapping and spectral features without static counterparts. When both imbalances of $W$ are nonzero, the density of $U$ exhibits a spectral edge followed by a second square-root onset. When only one is nonzero, a plateau at approximately half the bulk density replaces the gap, followed by a square-root onset toward the bulk. We derive and numerically verify these profiles and find overlapping branches consistent with two superimposed GOE spectra. Finally, we construct concrete Floquet protocols realizing $U=W^n$ for any integer $n>2$, with $W$ belonging to ch-COE.",
+      "initial_submission_date": "2026-11-27T10:06:57Z",
+      "latest_update_date": "2026-12-05T07:32:23Z",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.stat-mech",
+        "quant-ph"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2611.37172v2",
+      "pdf_url": "https://arxiv.org/pdf/2611.37172v2",
+      "versions_seen": [
+        "2611.37172v1",
+        "2611.37172v2"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Computational / theoretical",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [
+          "We derive"
+        ],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-11-30T14:50:19.722625+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796919+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.08559",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.08559v1",
+      "title": "Ultrafast Light-Induced Multipole Currents",
+      "authors": [
+        "Sajjan Sheoran",
+        "Pratibha Dev",
+        "Stefano Sanvito"
+      ],
+      "abstract": "Electric and magnetic multipoles have recently emerged as useful order parameters in quantum materials. We demonstrate that ultrafast optical excitation can generate multipole currents and that their dependence on the polarization direction of a linearly polarized pulse provides a fingerprint of the symmetry class of transported multipoles. Using time-dependent tight-binding simulations and symmetry analysis for altermagnetic Lieb lattices and nonmagnetic transition-metal dichalcogenides, we predict sizable ultrafast Hall-like electric quadrupole (EQ) and magnetic octupole currents. In the transition-metal dichalcogenide model, we identify \\textit{pure} ultrafast electric-quadrupole transport, whose direction reverses with multicycle circularly polarized pulse helicity. The residual response is determined by the photoexcited density matrix and momentum-space multipole textures without requiring equilibrium local or global multipole order. The physics outlined here provides a route towards \\textit{ultrafast multipoletronics} originating from the materials' charge and spin anisotropies.",
+      "initial_submission_date": "2026-12-05T04:31:55Z",
+      "latest_update_date": "2026-12-05T04:31:55Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.08559v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.08559v1",
+      "versions_seen": [
+        "2612.08559v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Computational / theoretical",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [
+        "tight-binding",
+        "symmetry analysis"
+      ],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [
+          "we predict"
+        ],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-08T15:07:53.796922+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796922+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
     {
       "base_arxiv_id": "2612.04511",
       "current_version": 2,
@@ -51,7 +679,7 @@
         ]
       },
       "first_seen_at": "2026-12-04T04:56:41.417628+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457333+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796931+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -100,7 +728,7 @@
         ]
       },
       "first_seen_at": "2026-12-04T04:56:41.417631+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457360+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796937+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -146,7 +774,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417584+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457368+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796942+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -200,7 +828,7 @@
         ]
       },
       "first_seen_at": "2026-12-04T04:56:41.417613+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457372+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796947+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -248,7 +876,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417618+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457376+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796951+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -295,7 +923,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417623+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457379+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796956+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -337,7 +965,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417626+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457382+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796961+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -381,7 +1009,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417633+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457386+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796965+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -422,7 +1050,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117405+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457389+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796970+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -470,7 +1098,7 @@
         ]
       },
       "first_seen_at": "2026-12-03T03:23:27.117429+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457392+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796977+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -516,7 +1144,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117432+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457395+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796982+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -560,7 +1188,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117435+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457398+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796986+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -610,7 +1238,7 @@
         ]
       },
       "first_seen_at": "2026-12-03T03:23:27.117437+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457401+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796990+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -651,7 +1279,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117438+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457404+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.796998+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -695,7 +1323,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117440+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457408+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.797002+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -742,7 +1370,7 @@
         ]
       },
       "first_seen_at": "2026-12-03T03:23:27.117442+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457411+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.797007+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -785,7 +1413,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117444+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457414+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.797011+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -828,7 +1456,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117446+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457417+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.797015+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -874,61 +1502,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117447+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457419+00:00",
-      "ai_decision": null,
-      "ai_fingerprint": null
-    },
-    {
-      "base_arxiv_id": "2611.39789",
-      "current_version": 1,
-      "versioned_arxiv_id": "2611.39789v1",
-      "title": "Chiral phonon induced electron anomalous Hall effect in monolayer transition metal Dichalcogenides",
-      "authors": [
-        "Ka-San Mak",
-        "Jia-Xing Zhang",
-        "Wei Chen"
-      ],
-      "abstract": "We study the chiral phonon induced electron anomalous Hall effect in monolayer transition metal Dichalcogenides with hole doping in this work. The chiral phonon has been observed in this system in experiment previously. The electron Hamiltonian of the system breaks inversion symmetry but preserves time reversal symmetry. The strong spin-orbit coupling in the valence band results in spin polarization in each valley and spin-valley locking. We show that though the intrinsic electron anomalous Hall effect vanishes in this system due to the time reversal symmetry of the electron Hamiltonian, the extrinsic contribution to the anomalous Hall conductivity due to chiral phonon scatterings with the electrons is finite because the chiral phonon breaks time reversal symmetry in the system. We studied both the deformation potential and vector potential couplings of the chiral phonon and electrons and showed that the anomalous charge Hall effect due to deformation potential coupling in the two valleys cancel each other in the system. However, the total anomalous charge Hall effect of the two valleys due to vector potential coupling is finite. Besides, the inversion symmetry breaking in the system also results in significant valley Hall effect which includes both intrinsic and extrinsic contribution and in turn leads to spin Hall effect due to the spin-valley locking.",
-      "initial_submission_date": "2026-11-29T15:48:37Z",
-      "latest_update_date": "2026-11-29T15:48:37Z",
-      "categories": [
-        "cond-mat.mes-hall",
-        "cond-mat.str-el"
-      ],
-      "abstract_url": "https://arxiv.org/abs/2611.39789v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.39789v1",
-      "versions_seen": [
-        "2611.39789v1"
-      ],
-      "preliminary_include": true,
-      "preliminary_research_type": "Unclassified",
-      "preliminary_paper_nature": "Original research",
-      "detected_materials_or_systems": [
-        "transition metal dichalcogenide"
-      ],
-      "detected_experimental_methods": [],
-      "detected_computational_methods": [],
-      "detected_physical_properties": [
-        "chiral phonon"
-      ],
-      "matched_keywords": [
-        "chiral phonon",
-        "phonon"
-      ],
-      "classification_evidence": {
-        "primary_terms": [
-          "chiral phonon"
-        ],
-        "related_terms": [],
-        "author_experimental_actions": [],
-        "author_computational_actions": [],
-        "false_positive_terms": [],
-        "lattice_anchors": [
-          "phonon"
-        ]
-      },
-      "first_seen_at": "2026-12-03T03:23:27.117449+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457422+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.797019+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -979,7 +1553,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117451+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457425+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.797023+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1020,52 +1594,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117453+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457428+00:00",
-      "ai_decision": null,
-      "ai_fingerprint": null
-    },
-    {
-      "base_arxiv_id": "2611.37172",
-      "current_version": 1,
-      "versioned_arxiv_id": "2611.37172v1",
-      "title": "Exponentially many protected zero modes and spectral universality in Floquet many-body systems",
-      "authors": [
-        "Saptadip Roy",
-        "Arnab Sen"
-      ],
-      "abstract": "We study quasienergy statistics in two-step square-pulse drives of PXP-type chains and a transverse-field Ising chain with three-spin interactions. In all models, interplay between chirality and lattice symmetry protects exponentially many zero-quasienergy modes, while a protected imbalance at $π$ is forbidden. In one class of drives, the Floquet unitary $U$ follows the chiral circular orthogonal ensemble ch-COE($ν_0,0$), where $ν_0$ and $ν_π$ are the chiral imbalances at quasienergies $0$ and $π$. Its eigenphase density depends only on Hilbert-space dimension and the protected-mode count. A spectral edge separates zero modes from the rest of the spectrum, followed by a square-root onset to a constant bulk density. In another class, a dynamical symmetry combines half-period time translation with a unitary $G$ that exchanges the drive steps. The half-period unitary $W=G U_1=U_2 G$ then satisfies $U=W^2$ in the relevant symmetry sector. $W$ follows a generalized ch-COE($ν_0,ν_π$), allowing imbalances at both $0$ and $π$. Depending on the model and sector, $W$ may exchange symmetry blocks of $U$ or preserve a block. In the former case, $U$ retains the ch-COE($ν_0,0$) description. In the latter, squaring $W$ wraps its eigenphases and creates spectral features near zero quasienergy of $U$ that have no static counterpart. If $W$ has protected modes at both $0$ and $π$, the density of $U$ has an edge followed by a second square-root onset. If only one imbalance is nonzero, the edge becomes a plateau at roughly half the bulk density, followed by a square-root onset to the bulk value. We derive both profiles, confirm them numerically, and find level statistics consistent with a superposition of two GOE spectra with overlapping branches. Finally, we realize $U=W^n$ ($n>2$), with $W$ in ch-COE, in a concrete Floquet setup.",
-      "initial_submission_date": "2026-11-27T10:06:57Z",
-      "latest_update_date": "2026-11-27T10:06:57Z",
-      "categories": [
-        "cond-mat.str-el",
-        "cond-mat.stat-mech",
-        "quant-ph"
-      ],
-      "abstract_url": "https://arxiv.org/abs/2611.37172v1",
-      "pdf_url": "https://arxiv.org/pdf/2611.37172v1",
-      "versions_seen": [
-        "2611.37172v1"
-      ],
-      "preliminary_include": false,
-      "preliminary_research_type": "Computational / theoretical",
-      "preliminary_paper_nature": "Original research",
-      "detected_materials_or_systems": [],
-      "detected_experimental_methods": [],
-      "detected_computational_methods": [],
-      "detected_physical_properties": [],
-      "matched_keywords": [],
-      "classification_evidence": {
-        "primary_terms": [],
-        "related_terms": [],
-        "author_experimental_actions": [],
-        "author_computational_actions": [
-          "We derive"
-        ],
-        "false_positive_terms": [],
-        "lattice_anchors": []
-      },
-      "first_seen_at": "2026-11-30T14:50:19.722625+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457431+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.797027+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1108,7 +1637,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722654+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457434+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.797032+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1150,7 +1679,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722659+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457436+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.797036+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1196,7 +1725,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722662+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457439+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.797040+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1242,7 +1771,7 @@
         ]
       },
       "first_seen_at": "2026-11-30T14:50:19.722665+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457442+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.797045+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1287,7 +1816,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722667+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457445+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.797049+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1337,7 +1866,7 @@
         ]
       },
       "first_seen_at": "2026-11-30T14:50:19.722669+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457448+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.797053+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1380,7 +1909,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722672+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457451+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.797057+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1438,7 +1967,7 @@
         ]
       },
       "first_seen_at": "2026-11-26T13:29:43.217018+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457453+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.797061+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1530,7 +2059,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-26T13:29:43.217056+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457459+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.797065+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1572,7 +2101,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-26T13:29:43.217060+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457462+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.797069+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1630,7 +2159,7 @@
         ]
       },
       "first_seen_at": "2026-11-25T13:49:02.322308+00:00",
-      "last_seen_at": "2026-12-07T14:35:39.457465+00:00",
+      "last_seen_at": "2026-12-08T15:07:53.797073+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
