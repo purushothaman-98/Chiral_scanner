@@ -1,8 +1,108 @@
 {
   "schema_version": 1,
   "topic": "chiral phonons",
-  "updated_at": "2026-12-08T15:07:53.798601+00:00",
+  "updated_at": "2026-12-09T17:34:56.665545+00:00",
   "papers": [
+    {
+      "base_arxiv_id": "2612.13609",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.13609v1",
+      "title": "Anomalous Low-Energy Thermal Transport in the 1/9 Magnetization Plateau of a Kagome Antiferromagnet",
+      "authors": [
+        "Suguru Hosoi",
+        "Andrew AbdelMalak",
+        "Jui-Lin Chin",
+        "Minseong Lee",
+        "Eun Sang Choi",
+        "Filip Ronning",
+        "Shota Suetsugu",
+        "Zhengyang Liao",
+        "Yuqian Zhao",
+        "Boqiang Li",
+        "Yuesheng Li",
+        "Tomoya Asaba",
+        "Yuji Matsuda"
+      ],
+      "abstract": "The recently discovered 1/9 magnetization plateau in the kagome antiferromagnet YCu$_3$(OH)$_{6.5}$Br$_{2.5}$ represents a new regime of frustrated quantum magnetism whose microscopic nature remains largely unexplored. Here we report thermal-transport measurements within the lower portion of the 1/9 plateau (14--18 T). Below the plateau onset, the longitudinal thermal conductivity $κ_{xx}$ decreases with field, consistent with enhanced spin-phonon scattering. In contrast, within the plateau, $κ_{xx}$ increases continuously from 14 to 18 T at intermediate temperatures. This enhancement appears below $\\sim$2 K, peaks near 1 K, and is suppressed again at lower temperatures, with a sign reversal in $dκ_{xx}/dH$ below $\\sim$0.7 K. This characteristic temperature near 1 K lies well below the energy scales of magnetization-changing excitations inferred from the plateau width, the Zeeman coupling at 18 T, and the exchange interaction. This field evolution occurs while the magnetization remains nearly fixed at 1/9 of the saturation value. The contrast between an incompressible magnetization plateau and the temperature-field evolution of the thermal conductivity suggests that low-energy degrees of freedom within the plateau influence thermal transport. Their microscopic origin remains unresolved, and the present measurements cannot determine whether they carry heat directly or primarily modify phonon scattering. No discernible thermal Hall signal is observed under the measured conditions, with the thermal Hall conductance per layer far below the thermal conductance quantum. This provides a quantitative constraint on chiral-state proposals predicting a response of this magnitude, without excluding all chiral states. These results establish anomalous thermal transport within the measured portion of the 1/9 plateau and motivate microscopic theories of its low-energy dynamics.",
+      "initial_submission_date": "2026-12-08T18:02:17Z",
+      "latest_update_date": "2026-12-08T18:02:17Z",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.mtrl-sci"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.13609v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.13609v1",
+      "versions_seen": [
+        "2612.13609v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [
+        "phonon"
+      ],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": [
+          "phonon"
+        ]
+      },
+      "first_seen_at": "2026-12-09T17:34:56.664273+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664273+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.11998",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.11998v1",
+      "title": "Critical States with Chiral Entanglement Spectra from Local Constraints",
+      "authors": [
+        "Hyun-Yong Lee",
+        "Naoki Kawashima"
+      ],
+      "abstract": "We present a protocol to construct critical quantum states with chiral entanglement spectra from local constraints. Each tensor of a projected entangled-pair state obeys two constraints, conservation of a $\\mathbb{Z}_N$ charge on the virtual legs and annihilation of the tensor by a linear combination of operators that shift the charge. Both constraints are preserved under contraction, so that a $\\mathbb{Z}_N$ analog of a fermion annihilation operator emerges collectively on the virtual legs at the boundary of any finite region with the topology of a disk and annihilates the tensor network of the region. From the two constraints, we prove that the parent Hamiltonian becomes gapless on long tori. We also prove that, on a torus, the state is self-dual up to a phase under a Kramers-Wannier-type transformation that exchanges the $\\mathbb{Z}_N$ charge around one direction with the twist in the boundary conditions around the other. Applying the protocol to the honeycomb lattice, we obtain critical states with Ising topological order for $N=2$. For $N=3$, we find two critical phases in the space of variational parameters, with entanglement spectra of opposite chirality and with different anyon content, including a Fibonacci anyon in one of the phases. Generalizing the protocol to continuous symmetries, we construct $SU(2)$-symmetric states on the square lattice with spin $1/2$ and spin $1$ at each site and find numerically a critical bulk and chiral entanglement spectra. Finally, we prepare the $N=2$ state on the IBM Quantum processor by measuring plaquette operators derived from the tensors and confirm, through the Wilson loops around the torus, that the sector of the non-Abelian Ising anyon is produced, demonstrating that the protocol provides a prescription for quantum simulation.",
+      "initial_submission_date": "2026-12-07T19:52:29Z",
+      "latest_update_date": "2026-12-07T19:52:29Z",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.stat-mech",
+        "quant-ph"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.11998v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.11998v1",
+      "versions_seen": [
+        "2612.11998v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-09T17:34:56.664301+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664301+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
     {
       "base_arxiv_id": "2612.10997",
       "current_version": 1,
@@ -40,7 +140,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796848+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796848+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664315+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -82,7 +182,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796871+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796871+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664321+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -123,7 +223,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796876+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796876+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664325+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -172,7 +272,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796879+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796879+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664328+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -227,7 +327,7 @@
         ]
       },
       "first_seen_at": "2026-12-08T15:07:53.796882+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796882+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664331+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -275,7 +375,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796885+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796885+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664334+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -319,7 +419,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796888+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796888+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664337+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -374,7 +474,7 @@
         ]
       },
       "first_seen_at": "2026-12-03T03:23:27.117449+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796901+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664340+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -416,7 +516,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796905+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796905+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664343+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -484,7 +584,7 @@
         ]
       },
       "first_seen_at": "2026-12-08T15:07:53.796908+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796908+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664348+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -534,7 +634,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796911+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796911+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664351+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -580,7 +680,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722625+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796919+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664354+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -627,7 +727,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796922+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796922+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664357+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -679,7 +779,7 @@
         ]
       },
       "first_seen_at": "2026-12-04T04:56:41.417628+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796931+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664360+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -728,7 +828,7 @@
         ]
       },
       "first_seen_at": "2026-12-04T04:56:41.417631+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796937+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664363+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -774,7 +874,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417584+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796942+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664365+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -828,7 +928,7 @@
         ]
       },
       "first_seen_at": "2026-12-04T04:56:41.417613+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796947+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664368+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -876,7 +976,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417618+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796951+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664370+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -923,7 +1023,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417623+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796956+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664373+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -965,7 +1065,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417626+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796961+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664376+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1009,7 +1109,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417633+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796965+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664378+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1050,7 +1150,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117405+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796970+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664381+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1098,7 +1198,7 @@
         ]
       },
       "first_seen_at": "2026-12-03T03:23:27.117429+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796977+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664383+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1144,7 +1244,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117432+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796982+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664386+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1188,7 +1288,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117435+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796986+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664389+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1238,7 +1338,7 @@
         ]
       },
       "first_seen_at": "2026-12-03T03:23:27.117437+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796990+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664391+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1279,7 +1379,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117438+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.796998+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664394+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1323,7 +1423,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117440+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.797002+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664397+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1370,7 +1470,7 @@
         ]
       },
       "first_seen_at": "2026-12-03T03:23:27.117442+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.797007+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664400+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1413,7 +1513,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117444+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.797011+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664402+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1456,7 +1556,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117446+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.797015+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664405+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1502,7 +1602,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117447+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.797019+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664409+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1553,7 +1653,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117451+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.797023+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664412+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1594,7 +1694,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117453+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.797027+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664415+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1637,7 +1737,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722654+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.797032+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664418+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1679,7 +1779,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722659+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.797036+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664420+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1725,7 +1825,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722662+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.797040+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664423+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1771,7 +1871,7 @@
         ]
       },
       "first_seen_at": "2026-11-30T14:50:19.722665+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.797045+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664425+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1816,7 +1916,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722667+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.797049+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664428+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1866,7 +1966,7 @@
         ]
       },
       "first_seen_at": "2026-11-30T14:50:19.722669+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.797053+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664431+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1909,7 +2009,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-11-30T14:50:19.722672+00:00",
-      "last_seen_at": "2026-12-08T15:07:53.797057+00:00",
+      "last_seen_at": "2026-12-09T17:34:56.664433+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
