@@ -1,8 +1,375 @@
 {
   "schema_version": 1,
   "topic": "chiral phonons",
-  "updated_at": "2026-12-10T19:10:09.000422+00:00",
+  "updated_at": "2026-12-11T20:24:07.321405+00:00",
   "papers": [
+    {
+      "base_arxiv_id": "2612.16970",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.16970v1",
+      "title": "Charge and spin Hall viscosities of light-driven monolayer jacutingaite Pt$_2$HgSe$_3$: Dirac-mass resolution beyond the Hall conductivity",
+      "authors": [
+        "Tran C. Phong",
+        "Le T. T. Phuong"
+      ],
+      "abstract": "We compute the charge and spin Hall viscosities of monolayer jacutingaite (Pt$_2$HgSe$_3$), a large-gap Kane--Mele quantum spin Hall (QSH) insulator, under a perpendicular gate field and off-resonant circularly polarized light. Closed-form Kubo results for each spin--valley Dirac flavor show that, unlike the quantized Hall conductivity, the Hall viscosities are not piecewise constant: their cutoff-independent part is a sum of Chern numbers weighted by the squared Dirac masses. This has three consequences. First, inside the QSH phase, where the dc Hall conductivity vanishes, the charge Hall viscosity grows linearly with the light-induced Haldane mass and reverses sign with helicity, so weak, experimentally accessible drives already produce an odd viscosity. Second, the Hall viscosities are continuous across every topological transition. The transitions appear instead as jumps in their second derivatives with respect to gate and light, fixed exactly by the changes of the total, spin and valley Chern numbers. Rashba coupling shifts the transition between the QSH and trivial phases to weaker gate fields and makes this jump non-quantized. Third, in doped samples, the dependence of the charge (spin) Hall viscosity on the chemical potential gives a cutoff-free measure of the Floquet mass (the intrinsic spin--orbit coupling). We also show that the strain-induced pseudo-gauge field of the honeycomb lattice adds a contribution proportional to the Chern number. This contribution dominates the phonon Hall viscosity probed by surface acoustic waves, so phonon and electron-fluid probes measure different quantities. The results apply to all buckled honeycomb QSH insulators. Compared with silicene, germanene and stanene, Pt$_2$HgSe$_3$ gives the largest mass-resolved signal.",
+      "initial_submission_date": "2026-12-10T15:50:09Z",
+      "latest_update_date": "2026-12-10T15:50:09Z",
+      "categories": [
+        "cond-mat.mtrl-sci"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.16970v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16970v1",
+      "versions_seen": [
+        "2612.16970v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Computational / theoretical",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [
+        "phonon"
+      ],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [
+          "We compute"
+        ],
+        "false_positive_terms": [],
+        "lattice_anchors": [
+          "phonon"
+        ]
+      },
+      "first_seen_at": "2026-12-11T20:24:07.319578+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319578+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.16299",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.16299v1",
+      "title": "Proposal of a Topological Space-Time Crystal in the Honeycomb Lattice Fermion System Driven by Surface Acoustic Waves",
+      "authors": [
+        "Naoki Itsui",
+        "Masafumi Udagawa",
+        "Takashi Oka"
+      ],
+      "abstract": "Periodic driving is a powerful tool for controlling quantum matter and realizing phases without equilibrium counterparts. Most studies consider spatially uniform drives; a propagating wave instead breaks spatial and temporal translations separately while preserving a combined space-time translation, thereby realizing a space-time crystal. Here we study noninteracting fermions on the honeycomb lattice whose nearest-neighbor hoppings are modulated by the strain field of a surface acoustic wave (SAW), a setting motivated by graphene and Kitaev quantum spin liquids. Using the generalized Floquet--Bloch theory of space-time crystals, we compute the bulk and edge quasienergy spectra as functions of the SAW polarization, wave vector, amplitude, and frequency. Circularly polarized SAWs gap out the Dirac points, whereas linearly polarized SAWs leave them gapless. When the SAW frequency is comparable to the bandwidth, the system enters an anomalous Floquet phase, in which chiral edge modes traverse both the zero- and $π$-quasienergy gaps while all bulk Floquet bands have zero Chern number. A van Vleck expansion traces the gap to an effective Haldane-type next-nearest-neighbor hopping and relates its magnitude to the strain amplitude, wave vector, and frequency. Finally, we discuss applications to graphene and Kitaev quantum spin liquids and show that a SAW-induced Majorana gap in $α$-RuCl$_3$ can be opened.",
+      "initial_submission_date": "2026-12-10T07:57:25Z",
+      "latest_update_date": "2026-12-10T07:57:25Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.str-el"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.16299v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16299v1",
+      "versions_seen": [
+        "2612.16299v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Computational / theoretical",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [
+          "we compute"
+        ],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-11T20:24:07.319601+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319601+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.16241",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.16241v1",
+      "title": "Emergent Ising criticality in chirality-reversing active spinner lattices",
+      "authors": [
+        "Longfei Li",
+        "Xin Wu",
+        "Peng Liu",
+        "Mingcheng Yang"
+      ],
+      "abstract": "Active spinner fluids display anomalous transport analogous to that of electronic Hall systems. This analogy raises a natural question: can classical active spinners likewise exhibit the collective ordering and critical behavior of electronic spin systems, as in the Ising model? Here, we study a square lattice of inertial active spinners whose chirality flips through the interplay of thermal fluctuations, interparticle tangential coupling, and an external driving field. Despite the intrinsically nonequilibrium dynamics, numerical simulations reveal continuous ferromagnetic and antiferromagnetic transitions upon varying temperature, as well as a first-order transition driven by an external torque. The extracted critical exponents place the continuous transitions in the two-dimensional Ising universality class, corroborated by dynamic renormalization group analysis. These findings demonstrate how equilibrium Ising criticality emerges from nonequilibrium rotational dynamics.",
+      "initial_submission_date": "2026-12-10T07:02:04Z",
+      "latest_update_date": "2026-12-10T07:02:04Z",
+      "categories": [
+        "cond-mat.stat-mech",
+        "cond-mat.soft"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.16241v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16241v1",
+      "versions_seen": [
+        "2612.16241v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-11T20:24:07.319606+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319606+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.16147",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.16147v1",
+      "title": "Spin-Selective Floquet Topology and Anomalous Transverse Transport in Bicircularly Driven Honeycomb Antiferromagnets",
+      "authors": [
+        "Mudasir Shah",
+        "Laiba Saifullah",
+        "Muzamil Shah"
+      ],
+      "abstract": "We investigate the control of spin-selective Floquet topology and anomalous transverse responses in a compensated honeycomb antiferromagnet illuminated by counter-rotating bichromatic circularly polarized light. The relative phase and amplitude of the second harmonic reshape the Floquet mass, causing the two staggered-exchange spin sectors to undergo distinct band inversions. Exact one-period evolution yields $C=0,1,2$ Chern phases, including two $C=1$ states in which opposite conserved spin sectors carry the chiral boundary channel. Valley-gap transitions, full-zone ribbon spectra, and quasienergy-gap winding calculations consistently characterize these topological sectors. We further study the anomalous Hall, Nernst, and thermal Hall response kernels of the light-dressed effective bands. Their spin- and valley-dependent profiles reveal how optical control redistributes Berry curvature, producing different finite-doping responses even for configurations with identical total Chern numbers. The low-temperature limits recover the Chern-band Hall and Wiedemann--Franz relations within the equilibrium-occupation approximation. These results link phase-controlled spin-selective topology to the geometric structure of transverse thermoelectric and thermal responses.",
+      "initial_submission_date": "2026-12-10T05:24:29Z",
+      "latest_update_date": "2026-12-10T05:24:29Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.16147v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16147v1",
+      "versions_seen": [
+        "2612.16147v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-11T20:24:07.319610+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319610+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.16003",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.16003v1",
+      "title": "Retarded magnon backaction and mode selection in a chiral soliton lattice",
+      "authors": [
+        "Shuai Zhang",
+        "Mingwei Wu",
+        "Jiarui Niu",
+        "Zeyi Zhu",
+        "Haoxiang Xu",
+        "Mengdi Yin",
+        "Ronghua Liu"
+      ],
+      "abstract": "A pinned chiral soliton lattice reflects magnons and supports collective displacements of its kinks. We show how the force exerted by the reflected magnons destabilizes a phason and sets the spacing of a frequency comb. In a coupled-mode theory, a displacement scatters the pump into sidebands whose propagation gives the radiation force a retarded component. An independent Floquet analysis of the micromagnetic dynamics shows that replacing the sideband response by its instantaneous value restores positive damping to the front mode. In the coupled-mode theory, both relaxation of the driven front and overlapping magnon resonances contribute to the delay. For quasiperiodic Landau--Lifshitz--Gilbert motion with zero degree of the magnetization map at each cell, we derive an exact spectral balance between net Stokes transfer and dissipation in the slow motion. This balance counts sidebands absorbed inside the lattice as well as those that reach a lead. The same scattering vertex weakens at finite displacement and limits the amplitude in the reduced theory. The termination selects among standing phasons in short lattices, while a distinct branch emits a damped phason wave in long lattices. Its comb spacing consequently departs from the inverse-length scaling of a standing mode.",
+      "initial_submission_date": "2026-12-10T02:15:42Z",
+      "latest_update_date": "2026-12-10T02:15:42Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.16003v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.16003v1",
+      "versions_seen": [
+        "2612.16003v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Computational / theoretical",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [
+          "we derive"
+        ],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-11T20:24:07.319613+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319613+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.15983",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.15983v1",
+      "title": "Self-Oscillating Magnetic Bragg Mirror",
+      "authors": [
+        "Shuai Zhang",
+        "Mingwei Wu",
+        "Jiarui Niu",
+        "Zeyi Zhu",
+        "Haoxiang Xu",
+        "Mengdi Yin",
+        "Ronghua Liu"
+      ],
+      "abstract": "We predict a self-oscillating magnetic Bragg mirror formed by a pinned chiral soliton lattice. Micromagnetic simulations with CrNb$_3$S$_6$ parameters show that monochromatic spin-wave pumping deforms the lattice front and destabilizes a collective phason mode. On the same pump-periodic background, replacing the full micromagnetic sideband response by its instantaneous limit stabilizes the front mode at the tested drives, establishing the essential role of retarded magnon backaction. Coupled-mode theory relates the delayed feedback to magnon population relaxation and broad, overlapping front resonances. An exact dissipative energy balance identifies net Stokes scattering as the power source sustaining the oscillation. Front and radiating phason branches exhibit distinct frequency dependences on lattice length. The reflected frequency comb provides a spectral readout of this motion, with spacing tunable by drive amplitude at fixed pump frequency.",
+      "initial_submission_date": "2026-12-10T01:49:24Z",
+      "latest_update_date": "2026-12-10T01:49:24Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.15983v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15983v1",
+      "versions_seen": [
+        "2612.15983v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Computational / theoretical",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [
+          "We predict"
+        ],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-11T20:24:07.319616+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319616+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.15889",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.15889v1",
+      "title": "Quantum simulation of the $\\mathbb{Z}_3$ chiral clock model with globally driven Rydberg atom arrays",
+      "authors": [
+        "Denis V. Kurlov",
+        "Anatoliy I. Lotkov",
+        "Valerii K. Kozin",
+        "Chayma Bouazza",
+        "Jelena Klinovaja",
+        "Daniel Loss"
+      ],
+      "abstract": "The $\\mathbb{Z}_3$ chiral clock model is the minimal lattice model that hosts parafermion edge modes, the interacting $\\mathbb{Z}_n$ generalization of Majorana modes. We show how a globally driven Rydberg atom array realizes this model in its low-energy sector. A logical qutrit is encoded in the single-excitation manifold of a triangular three-atom cell. The global Rabi drive generates the transverse field and a common rotation of the unit cells makes the effective qutrit-qutrit interaction chiral. The $\\mathbb{Z}_3$ symmetry broken by the bond geometry is restored by two Rabi-dressed ancilla atoms per bond, whose adiabatic response cancels the two-body $\\mathbb{Z}_3$-breaking terms, and by per-vertex detuning offsets that absorb the one-body $\\mathbb{Z}_3$-breaking remainder. We use a realistic parameter regime achievable in present-day experiments. The exact diagonalization of the full microscopic Rydberg Hamiltonian demonstrates excellent agreement between its low-energy spectrum and the full spectrum of the chiral clock model. In noiseless simulations, a global anneal prepares the low-energy ordered manifold. Time-programmable per-atom detunings prepare clock configurations whose subsequent quench dynamics closely follow the target model. Both demonstrated preparation protocols exceed the platform's quoted total programmed-duration limit.",
+      "initial_submission_date": "2026-12-09T23:05:13Z",
+      "latest_update_date": "2026-12-09T23:05:13Z",
+      "categories": [
+        "quant-ph",
+        "cond-mat.mes-hall"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.15889v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15889v1",
+      "versions_seen": [
+        "2612.15889v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-11T20:24:07.319619+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319619+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.15645",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.15645v1",
+      "title": "Chiral Spin Textures on a Triangular Lattice: Application to Valley-Polarized Wigner Crystals",
+      "authors": [
+        "Aatmaj Rajesh",
+        "Ahmed E. Fahmy",
+        "Austin Merkel",
+        "Brian Skinner"
+      ],
+      "abstract": "In the electronic Wigner crystal, the spin ordering is determined by an interplay between different ring exchange processes. In the presence of time reversal symmetry breaking, as arises in valley-polarized Wigner crystals in multilayer graphene, these ring exchange processes produce a chiral term in the spin Hamiltonian. Here we study the classical ground states of this Hamiltonian and find an intricate phase diagram that includes a cascade of skyrmion crystal phases. We develop an analytical description of these phases from which we obtain the full phase diagram and point to distinctive features in the magnetic susceptibility. We then use spin wave theory to understand the breaking of certain classically degenerate states and to comment on thermodynamic measurements that can distinguish different phases. We comment in detail on the application of our results to ongoing experiments in rhombohedral graphene.",
+      "initial_submission_date": "2026-12-09T19:00:01Z",
+      "latest_update_date": "2026-12-09T19:00:01Z",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.mes-hall",
+        "cond-mat.other"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.15645v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.15645v1",
+      "versions_seen": [
+        "2612.15645v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [
+          "chiral spin texture"
+        ],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-11T20:24:07.319625+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319625+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
     {
       "base_arxiv_id": "2612.10983",
       "current_version": 2,
@@ -42,7 +409,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796871+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998544+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319637+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -85,7 +452,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-10T19:10:08.998573+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998573+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319645+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -143,7 +510,7 @@
         ]
       },
       "first_seen_at": "2026-12-10T19:10:08.998578+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998578+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319651+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -184,7 +551,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-10T19:10:08.998582+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998582+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319656+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -241,7 +608,7 @@
         ]
       },
       "first_seen_at": "2026-12-09T17:34:56.664273+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998591+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319661+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -284,7 +651,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-09T17:34:56.664301+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998598+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319666+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -325,7 +692,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796848+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998602+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319670+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -366,7 +733,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796876+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998606+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319675+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -415,7 +782,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796879+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998610+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319679+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -470,7 +837,7 @@
         ]
       },
       "first_seen_at": "2026-12-08T15:07:53.796882+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998613+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319684+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -518,7 +885,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796885+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998616+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319688+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -562,7 +929,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796888+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998619+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319692+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -617,7 +984,7 @@
         ]
       },
       "first_seen_at": "2026-12-03T03:23:27.117449+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998622+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319697+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -659,7 +1026,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796905+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998625+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319701+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -727,7 +1094,7 @@
         ]
       },
       "first_seen_at": "2026-12-08T15:07:53.796908+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998628+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319705+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -777,7 +1144,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796911+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998631+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319709+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -870,7 +1237,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796922+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998637+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319714+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -922,7 +1289,7 @@
         ]
       },
       "first_seen_at": "2026-12-04T04:56:41.417628+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998641+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319718+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -971,7 +1338,7 @@
         ]
       },
       "first_seen_at": "2026-12-04T04:56:41.417631+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998644+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319723+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1017,7 +1384,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417584+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998646+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319727+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1071,7 +1438,7 @@
         ]
       },
       "first_seen_at": "2026-12-04T04:56:41.417613+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998649+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319731+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1119,7 +1486,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417618+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998652+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319735+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1166,7 +1533,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417623+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998655+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319740+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1208,7 +1575,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417626+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998658+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319744+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1252,7 +1619,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417633+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998661+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319748+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1293,7 +1660,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117405+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998664+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319752+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1341,7 +1708,7 @@
         ]
       },
       "first_seen_at": "2026-12-03T03:23:27.117429+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998667+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319757+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1387,7 +1754,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117432+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998671+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319761+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1431,7 +1798,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117435+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998674+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319765+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1481,7 +1848,7 @@
         ]
       },
       "first_seen_at": "2026-12-03T03:23:27.117437+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998677+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319769+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1522,7 +1889,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117438+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998680+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319774+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1566,7 +1933,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117440+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998683+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319781+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1613,7 +1980,7 @@
         ]
       },
       "first_seen_at": "2026-12-03T03:23:27.117442+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998685+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319785+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1656,7 +2023,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117444+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998688+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319789+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1699,7 +2066,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117446+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998691+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319793+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1745,7 +2112,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117447+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998693+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319797+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1796,7 +2163,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117451+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998698+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319802+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1837,7 +2204,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117453+00:00",
-      "last_seen_at": "2026-12-10T19:10:08.998701+00:00",
+      "last_seen_at": "2026-12-11T20:24:07.319806+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
