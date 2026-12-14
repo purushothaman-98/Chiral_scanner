@@ -1,8 +1,280 @@
 {
   "schema_version": 1,
   "topic": "chiral phonons",
-  "updated_at": "2026-12-13T18:46:27.772509+00:00",
+  "updated_at": "2026-12-14T20:20:38.262598+00:00",
   "papers": [
+    {
+      "base_arxiv_id": "2612.02204",
+      "current_version": 3,
+      "versioned_arxiv_id": "2612.02204v3",
+      "title": "Spectral gap, stability, and $\\mathbb{Z}_2$ topological order for isotropic and anisotropic triangular-lattice quantum dimer models",
+      "authors": [
+        "Yuanda Xu"
+      ],
+      "abstract": "We prove that the standard pure $4$-cycle Moessner--Sondhi quantum dimer model $H_{\\rm MS}(t,V)$ on the triangular lattice has a gapped $\\mathbb{Z}_2$ topological liquid phase for $V<t$ near the Rokhsar--Kivelson (RK) point $V=t$, and extend the $\\{4,6,8\\}$- and $4$-cycle gap and off-RK stability theories across the anisotropic interpolation $(1,1,z)$, $z\\in(0,1]$. On large even-area tori at $z=1$, $V=t$, each topological sector splits under lozenge flips into a unique liquid component of weight $1-O(e^{-cN})$ and at most twelve period-$4$ frozen singletons; the pure-lozenge chain has a volume-independent gap $g_*>0$ on each liquid component. For fixed small $λ=(t-V)/t>0$, on large bounded-aspect-ratio tori $H_{\\rm MS}$ has four ground states split by $O(te^{-cL})$, a gap $\\ge t\\min\\{g,aλN\\}$ above them (also on edge qubits), and a uniformly gapped quasi-local path to the $\\{4,6,8\\}$ reference liquid, inheriting LTQO and $\\operatorname{Rep}D(\\mathbb{Z}_2)$ braiding. The foundation is an analytic theory of the general-rate Kenyon--Rémila $\\{4,6,8\\}$-cycle RK Hamiltonian, where Pfaffian rank-one cancellation overcomes the gapless chiral Majorana edge mode of the Kasteleyn operator. It yields an aspect-ratio-free torus gap, fourfold degeneracy, LTQO, fat-domain and infinite-volume Gibbs-measure gaps, open-ball stability on polynomial-volume tori, and strict-cone superselection completeness $\\operatorname{Rep}D(\\mathbb{Z}_2)$, excluding double-semion order. Along $(1,1,z)$ on even square tori, a weak-tangent two-scale buffer gives, on every $[z_0,1]\\subset(0,1]$, uniform $\\{4,6,8\\}$ and pure $4$-cycle liquid gaps, exponential LTQO, open non-RK stability tubes, and an extensive $V<t$ liquid phase; in the iterated limit $L\\to\\infty$, $z\\downarrow 0$, the gaps are at most $8πz^2$ ($\\{4,6,8\\}$) and $8(1-π^{-1})^2z^4\\log(1/z)$ (pure $4$-cycle).",
+      "initial_submission_date": "2026-12-01T16:52:28Z",
+      "latest_update_date": "2026-12-11T18:57:44Z",
+      "categories": [
+        "cond-mat.str-el",
+        "math-ph",
+        "math.PR",
+        "quant-ph"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.02204v3",
+      "pdf_url": "https://arxiv.org/pdf/2612.02204v3",
+      "versions_seen": [
+        "2612.02204v3"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-14T20:20:38.259682+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259682+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.18925",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.18925v1",
+      "title": "Gray Soliton Lattice Emerging from the Helical State of Rashba Superconductors",
+      "authors": [
+        "Kohei Mukasa",
+        "Yusuke Masaki"
+      ],
+      "abstract": "Rashba superconductors under a magnetic field host finite-momentum superconductivity, which has attracted renewed attention as an intrinsic mechanism of the superconducting diode effect. Accordingly, finite-momentum pairing in these systems has been studied extensively, yet the fundamental properties of the amplitude-modulated stripe state, which competes with the phase-modulated helical state, remain unclear. Using fully self-consistent quasiclassical calculations, we determine the equilibrium finite-momentum states and their phase diagram. At low temperatures, the stripe state near its low-field boundary forms a lattice of gray solitons embedded in the helical state, and the transition at this boundary is driven first order by an attractive interaction between the solitons. We also show that Andreev bound states at the gray soliton cores provide a local spectroscopic signature of finite-momentum pairing, which is absent in the helical state with a uniform amplitude. Our findings reveal the key role of solitons in both the thermodynamics and excitation spectra of finite-momentum superconductivity in Rashba systems.",
+      "initial_submission_date": "2026-12-11T17:59:29Z",
+      "latest_update_date": "2026-12-11T17:59:29Z",
+      "categories": [
+        "cond-mat.supr-con"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.18925v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.18925v1",
+      "versions_seen": [
+        "2612.18925v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-14T20:20:38.259712+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259712+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.18718",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.18718v1",
+      "title": "Exact Entanglement Negativity in the Dirac CFT",
+      "authors": [
+        "Clay Cordova",
+        "Taeyeon Kim",
+        "Badis Labbedi"
+      ],
+      "abstract": "We compute exactly the logarithmic negativity of two disjoint intervals in the massless Dirac conformal field theory and the self-dual compact boson at arbitrary cross ratio. Using parity lines and a folding construction, we express ordinary partial-transpose moments as finite products and evaluate their even-replica limit. The negativity decays exponentially with separation, while mutual information decays algebraically. In the crossed channel, chiral fermion parity organizes the positive and negative partial-transpose spectra into rescaled copies of a common spectrum. Both results agree with lattice calculations without fitted parameters.",
+      "initial_submission_date": "2026-12-11T15:47:08Z",
+      "latest_update_date": "2026-12-11T15:47:08Z",
+      "categories": [
+        "hep-th",
+        "cond-mat.stat-mech",
+        "cond-mat.str-el",
+        "quant-ph"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.18718v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.18718v1",
+      "versions_seen": [
+        "2612.18718v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Computational / theoretical",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [
+          "We compute"
+        ],
+        "false_positive_terms": [
+          "chiral fermion"
+        ],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-14T20:20:38.259717+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259717+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.18673",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.18673v1",
+      "title": "Anyon-induced magnetic order: magnetization plateau transitions from chiral spin liquids",
+      "authors": [
+        "Mao Koike",
+        "T. Senthil",
+        "L. Shackleton"
+      ],
+      "abstract": "We study the fate of a chiral spin liquid in a magnetic field, which acts as a chemical potential for its spin-carrying semion excitations. We show that a finite density of semions can induce transverse magnetic order, providing a magnetic analogue of anyon-induced superconductivity. The transition is described by two species of nonrelativistic fermions coupled to a level-two Chern--Simons gauge field, and the two-semion continuum gives a square-root onset in the spin structure factor. We examine how lattice symmetries constrain the magnetic ordering pattern and how interlayer couplings affect the transition. Density matrix renormalization group calculations on a square-lattice spin model give evidence for transverse Néel order at finite polarization, supporting anyon-induced antiferromagnetism.",
+      "initial_submission_date": "2026-12-11T15:20:50Z",
+      "latest_update_date": "2026-12-11T15:20:50Z",
+      "categories": [
+        "cond-mat.str-el"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.18673v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.18673v1",
+      "versions_seen": [
+        "2612.18673v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-14T20:20:38.259721+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259721+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.18186",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.18186v1",
+      "title": "Quantum-geometric fingerprint of superconducting Lifshitz transition",
+      "authors": [
+        "Andreas Sinner",
+        "Vladimir Stephanovich",
+        "Maciej Lewenstein"
+      ],
+      "abstract": "On a checkerboard lattice, a Haldane-type gap turns the lower band into a nearly flat Chern one. Tuning the filling drives a normal-state Lifshitz transition, at which a zero-energy ring around the $M$ point shrinks to a point. Uniform on-site singlet pairing appears as chiral $d+id$ within this band, but at the band edge it couples the band only to the upper one. Therefore we solve the Bogoliubov--de Gennes problem for both bands. Its exact solution at the $M$ point defines a superconducting Lifshitz mass, which combines the filling, the Haldane gap, and the pairing amplitude, and reduces to the normal-state Lifshitz mass without pairing. The chiral phase whose Chern number equals two occupies a half-disk in the plane of filling and pairing amplitude and is separated from the normal-state Lifshitz point by a window in which the normal state has a Fermi ring while the superconducting state exhibits singular quantum geometry. At the transition, the quantum geometry of the lowest pair-breaking transition, which we call the {\\em{Bogoliubov pair}}, develops a singular contour, on which the metric bubbles degenerate into line segments, while the spin Hall response jumps between quantized plateaus. These results establish the superconducting Lifshitz transition as the common origin of the topological, geometric, and spectroscopic signatures of the paired state.",
+      "initial_submission_date": "2026-12-11T09:02:13Z",
+      "latest_update_date": "2026-12-11T09:02:13Z",
+      "categories": [
+        "cond-mat.supr-con",
+        "cond-mat.other",
+        "cond-mat.str-el",
+        "quant-ph"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.18186v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.18186v1",
+      "versions_seen": [
+        "2612.18186v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Computational / theoretical",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [
+          "we solve"
+        ],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-14T20:20:38.259724+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259724+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.17549",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.17549v1",
+      "title": "Long-Range Spin Exchange Mediated by Phonon Vacuum Fluctuations",
+      "authors": [
+        "Pablo Reiser",
+        "Habib Rostami"
+      ],
+      "abstract": "Can localized spins interact over long distances in the absence of itinerant electrons? We show that vacuum fluctuations of phonon angular momentum mediate long-range Ising exchange in two-dimensional insulators, even when individual phonon modes carry no mean angular momentum. Virtual acoustic phonon pairs generate a nonanalytic $|\\mathbf{k}|$ contribution to the angular-momentum susceptibility, giving rise to a universal, isotropic, nonoscillatory $R^{-3}$ interaction. On a hexagonal lattice, the exchange sign depends on the impurity sublattices and spin--phonon couplings. The interaction exhibits thermal scaling and vanishes between distinct sites in the classical limit, establishing an intrinsically quantum phononic counterpart of the electronic RKKY interaction.",
+      "initial_submission_date": "2026-12-10T19:00:07Z",
+      "latest_update_date": "2026-12-10T19:00:07Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.17549v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.17549v1",
+      "versions_seen": [
+        "2612.17549v1"
+      ],
+      "preliminary_include": true,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [
+        "phonon angular momentum"
+      ],
+      "matched_keywords": [
+        "phonon angular momentum",
+        "phonon"
+      ],
+      "classification_evidence": {
+        "primary_terms": [
+          "phonon angular momentum"
+        ],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": [
+          "phonon"
+        ]
+      },
+      "first_seen_at": "2026-12-14T20:20:38.259726+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259726+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
     {
       "base_arxiv_id": "2612.16970",
       "current_version": 1,
@@ -46,7 +318,7 @@
         ]
       },
       "first_seen_at": "2026-12-11T20:24:07.319578+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770626+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259740+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -91,7 +363,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-11T20:24:07.319601+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770654+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259747+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -135,7 +407,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-11T20:24:07.319606+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770659+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259752+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -177,7 +449,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-11T20:24:07.319610+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770662+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259757+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -225,7 +497,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-11T20:24:07.319613+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770665+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259761+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -273,7 +545,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-11T20:24:07.319616+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770669+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259765+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -319,7 +591,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-11T20:24:07.319619+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770672+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259769+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -366,7 +638,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-11T20:24:07.319625+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770675+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259774+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -409,7 +681,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796871+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770678+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259779+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -452,7 +724,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-10T19:10:08.998573+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770681+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259784+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -510,7 +782,7 @@
         ]
       },
       "first_seen_at": "2026-12-10T19:10:08.998578+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770684+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259788+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -551,7 +823,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-10T19:10:08.998582+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770687+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259792+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -608,7 +880,7 @@
         ]
       },
       "first_seen_at": "2026-12-09T17:34:56.664273+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770691+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259796+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -651,7 +923,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-09T17:34:56.664301+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770693+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259800+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -692,7 +964,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796848+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770696+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259804+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -733,7 +1005,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796876+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770699+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259808+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -782,7 +1054,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796879+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770702+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259812+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -837,7 +1109,7 @@
         ]
       },
       "first_seen_at": "2026-12-08T15:07:53.796882+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770705+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259819+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -885,7 +1157,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796885+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770707+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259824+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -929,7 +1201,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796888+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770710+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259827+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1026,7 +1298,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796905+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770713+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259831+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1094,7 +1366,7 @@
         ]
       },
       "first_seen_at": "2026-12-08T15:07:53.796908+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770715+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259837+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1144,7 +1416,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796911+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770719+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259842+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1237,7 +1509,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-08T15:07:53.796922+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770722+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259847+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1289,7 +1561,7 @@
         ]
       },
       "first_seen_at": "2026-12-04T04:56:41.417628+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770725+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259851+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1338,7 +1610,7 @@
         ]
       },
       "first_seen_at": "2026-12-04T04:56:41.417631+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770728+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259855+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1384,7 +1656,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417584+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770731+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259859+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1438,7 +1710,7 @@
         ]
       },
       "first_seen_at": "2026-12-04T04:56:41.417613+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770733+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259864+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1486,7 +1758,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417618+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770736+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259868+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1533,7 +1805,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417623+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770739+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259872+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1575,7 +1847,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417626+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770742+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259875+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1619,7 +1891,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-04T04:56:41.417633+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770744+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259879+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1660,7 +1932,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117405+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770747+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259883+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1708,7 +1980,7 @@
         ]
       },
       "first_seen_at": "2026-12-03T03:23:27.117429+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770750+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259888+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1754,7 +2026,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117432+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770752+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259891+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1798,7 +2070,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-03T03:23:27.117435+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770755+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259896+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1848,7 +2120,7 @@
         ]
       },
       "first_seen_at": "2026-12-03T03:23:27.117437+00:00",
-      "last_seen_at": "2026-12-13T18:46:27.770758+00:00",
+      "last_seen_at": "2026-12-14T20:20:38.259900+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
