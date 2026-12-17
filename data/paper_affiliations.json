@@ -934,7 +934,7 @@
       "name": "University of Liège",
       "short_name": "University of Liège",
       "city": "Liège",
-      "region": null,
+      "region": "Wallonia",
       "country_code": "BE",
       "country": "Belgium",
       "latitude": 50.633731842041016,
@@ -3553,6 +3553,36 @@
       "openalex_id": "https://openalex.org/I4405275017",
       "ror_id": "https://ror.org/02spjd661",
       "evidence_url": "https://openalex.org/I4405275017",
+      "source": "OpenAlex"
+    },
+    "openalex:I17653759": {
+      "name": "Fund for Scientific Research",
+      "short_name": "Fund for Scientific Research",
+      "city": "Brussels",
+      "region": "Brussels Capital",
+      "country_code": "BE",
+      "country": "Belgium",
+      "latitude": 50.85045,
+      "longitude": 4.34878,
+      "institution_type": "nonprofit",
+      "openalex_id": "https://openalex.org/I17653759",
+      "ror_id": "https://ror.org/03q83t159",
+      "evidence_url": "https://openalex.org/I17653759",
+      "source": "OpenAlex"
+    },
+    "openalex:I4210130123": {
+      "name": "European Theoretical Spectroscopy Facility",
+      "short_name": "European Theoretical Spectroscopy Facility",
+      "city": "Liège",
+      "region": "Wallonia",
+      "country_code": "BE",
+      "country": "Belgium",
+      "latitude": 50.58254623413086,
+      "longitude": 5.5662760734558105,
+      "institution_type": "facility",
+      "openalex_id": "https://openalex.org/I4210130123",
+      "ror_id": "https://ror.org/0390vgx68",
+      "evidence_url": "https://openalex.org/I4210130123",
       "source": "OpenAlex"
     }
   },
@@ -13494,6 +13524,46 @@
         "OpenAlex",
         "arXiv"
       ]
+    },
+    "2607.26986": {
+      "paper_id": "2607.26986",
+      "paper_version": 2,
+      "title": "Theory of phonon-magnon hybridization and angular momentum in CrI$_3$ and CrBr$_3$",
+      "doi": "10.21468/scipostphys.21.6.147",
+      "metadata_work_id": "https://openalex.org/W7171868675",
+      "openalex_work_id": "https://openalex.org/W7171868675",
+      "metadata_provider": "OpenAlex",
+      "match_method": "openalex_doi",
+      "match_score": 1.0,
+      "author_scope": "first_and_corresponding",
+      "authors": [
+        {
+          "paper_author_name": "Maxime Mignolet",
+          "name": "Maxime Mignolet",
+          "openalex_author_id": "https://openalex.org/A5033634422",
+          "orcid": "https://orcid.org/0009-0003-2272-697X",
+          "author_position": "first",
+          "is_corresponding": false,
+          "author_roles": [
+            "first"
+          ],
+          "institution_ids": [
+            "openalex:I157674565",
+            "openalex:I17653759",
+            "openalex:I4210130123"
+          ],
+          "affiliation_labels": [
+            "European Theoretical Spectroscopy Facility",
+            "Fonds National de la Recherche Scientifique",
+            "Université de Liège"
+          ]
+        }
+      ],
+      "enriched_at": "2026-12-17T21:24:50.274924+00:00",
+      "sources": [
+        "OpenAlex",
+        "arXiv"
+      ]
     }
   },
   "unresolved": {
@@ -13586,19 +13656,13 @@
       "title": "$T_{3}$Pb$_{2}Ch_{2}$ ($T$=Pd,Pt and $Ch$=S,Se) with transition metal kagome net: Dynamical properties, phonon nodal line, phonon surface states, and chiral phonons",
       "reason": "no_conservative_match_or_resolved_affiliation",
       "last_attempted_at": "2026-12-10T21:08:59.970467+00:00"
-    },
-    "2607.26986": {
-      "paper_id": "2607.26986",
-      "title": "Theory of phonon-magnon hybridization and angular momentum in CrI$_3$ and CrBr$_3$",
-      "reason": "no_conservative_match_or_resolved_affiliation",
-      "last_attempted_at": "2026-12-03T18:57:52.185015+00:00"
     }
   },
   "schema_version": 2,
   "description": "Paper-specific first-author and explicitly identified corresponding-author affiliations from arXiv/OpenAlex/Crossref/ROR; uncertain identities remain unresolved.",
-  "generated_at": "2026-12-17T11:50:25.052359+00:00",
+  "generated_at": "2026-12-17T21:24:50.275010+00:00",
   "eligible_field_papers": 246,
-  "resolved_papers": 230,
-  "unresolved_papers": 16,
+  "resolved_papers": 231,
+  "unresolved_papers": 15,
   "author_scope": "first_and_corresponding"
 }
