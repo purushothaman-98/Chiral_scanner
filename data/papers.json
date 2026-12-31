@@ -1,8 +1,272 @@
 {
   "schema_version": 1,
   "topic": "chiral phonons",
-  "updated_at": "2026-12-30T11:30:24.305052+00:00",
+  "updated_at": "2026-12-31T11:52:38.079617+00:00",
   "papers": [
+    {
+      "base_arxiv_id": "2612.49146",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.49146v1",
+      "title": "Agentic exploration of topological quantum matter",
+      "authors": [
+        "Qicheng Tang",
+        "Liangdong Hu",
+        "Naixu Guo",
+        "Wei Zhu",
+        "Jiaqi Cai"
+      ],
+      "abstract": "Topological quantum matter exhibits anyons with fractional statistics, which has potential applications in topological quantum computation. The fusion and braiding of these anyons are mathematically described by tensor categories and physically verifiable in microscopic lattice models. However, constructing such categories systematically and identifying microscopic interactions that realize a target topological order remain challenging. Here, we couple large language model agents with rule-based verification and numerical investigation to guide method development and candidate construction. We demonstrate the power of this system via several breakthroughs in topological quantum matter. In category research, we resolve an open categorification problem and derive the associated topological orders, in which every non-Abelian anyon type supports qutrit encoding for universal quantum computing by braiding. In lattice research, we address the long-standing challenge of realizing pure chiral Fibonacci topological order with short-range spin interactions. In particular, we identify a candidate realization in a bilayer spin model, supported by finite-size numerical evidence. Our work demonstrates how agentic exploration can advance discovery in topological quantum matter and illustrates a framework for investigating open-ended scientific problems.",
+      "initial_submission_date": "2026-12-30T18:57:32Z",
+      "latest_update_date": "2026-12-30T18:57:32Z",
+      "categories": [
+        "cond-mat.str-el",
+        "math-ph",
+        "quant-ph"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.49146v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49146v1",
+      "versions_seen": [
+        "2612.49146v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-31T11:52:38.077608+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077608+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.49005",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.49005v1",
+      "title": "A Lattice Representation of the Laughlin Liquid",
+      "authors": [
+        "Carolina Paiva",
+        "Raquel Queiroz"
+      ],
+      "abstract": "We construct the $ν=1/3$ Laughlin ground space on a torus from the first Haldane pseudopotential $V_1$, without assuming a trial wavefunction. For this, we construct a minimal triangular lattice and enlarge its unit cell to enclose three flux quanta, so that it contains one electron on average. At each site an electron may occupy any of three projected cell natural orbitals with angular momentum $m=0,1,2$, which we call \\emph{bubbles}. Bubbles in different cells overlap, because the nonzero Chern number forbids an orthonormal basis of exponentially localized orbitals. In the Laughlin state, their relative occupations become highly correlated. Remarkably, these correlations take the form of local and global rules determined by $V_1$ and the single-particle orbital overlaps. We find that, in the lattice, an electron in the $m=0$ bubble excludes both $m=1$ and $m=2$ occupations on the same site, but $m=1$ and $m=2$ can be occupied together. With one site per electron, these two local rules leave exponentially many states. However, $V_1$ also requires pair amplitudes to cancel coherently across the lattice. Together, these conditions enforce a cubic zero wherever two electrons meet and leave only the three Laughlin states, which are thus the exact zero modes of a frustration-free lattice Hamiltonian. In this representation, the Laughlin state can be interpreted as a \\emph{bubbling liquid}, in which each site fluctuates among five orbital occupations: it can be empty (a holon), singly occupied in any of the three bubbles, or doubly occupied (a doublon), in a fully correlated manner which leaves the density uniform. Analogous pair constraints can be obtained from the single-particle wavefunctions even beyond the lowest Landau level, such as in Chern bands.",
+      "initial_submission_date": "2026-12-30T18:01:41Z",
+      "latest_update_date": "2026-12-30T18:01:41Z",
+      "categories": [
+        "cond-mat.str-el"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.49005v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.49005v1",
+      "versions_seen": [
+        "2612.49005v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-31T11:52:38.077633+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077633+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.48629",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.48629v1",
+      "title": "Emergent phase from competing order-by-disorder mechanisms",
+      "authors": [
+        "Vishnu Pulloor Kuttanikkad",
+        "Pranay Patil",
+        "Rajesh Narayanan",
+        "Thomas Vojta",
+        "José A. Hoyos"
+      ],
+      "abstract": "Order-by-disorder denotes mechanisms by which thermal, quantum, or structural fluctuations stabilize a specific ordered state in a system that otherwise has many degenerate states. We report that the competition between two order-by-disorder mechanisms can induce a distinct ordered phase that differs from the phases selected by each mechanism individually. We demonstrate this phenomenon in the frustrated square-lattice $J_1$-$J_2$ XY model. Thermal order-by-disorder selects collinear states, whereas vacancies energetically favor anticollinear states. The competition between these mechanisms produces an intermediate phase between the collinear nematic and anticollinear spin-vorticity density wave phases. This vestigial phase features an oblique vector-chiral order that breaks a $\\mathbb{Z}_2 \\times \\mathbb{Z}_2$ symmetry and changes continuously with temperature. We study this phase via Monte Carlo simulations, supported by a renormalized mean-field theory, and we consider its stability against random field effects. We then discuss general conditions under which this phase can exist as well as applications to other classical and quantum many-particle systems.",
+      "initial_submission_date": "2026-12-30T15:19:55Z",
+      "latest_update_date": "2026-12-30T15:19:55Z",
+      "categories": [
+        "cond-mat.str-el",
+        "cond-mat.dis-nn",
+        "cond-mat.stat-mech"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.48629v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48629v1",
+      "versions_seen": [
+        "2612.48629v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-31T11:52:38.077638+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077638+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.48253",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.48253v1",
+      "title": "Longitudinal Plasmon Echoes Link Slow Light and Attenuation in Chiral Edge States",
+      "authors": [
+        "Jie Xu",
+        "Mengting Yang",
+        "Qian Shen",
+        "Yun You",
+        "Yamei Luo",
+        "Kosmas L. Tsakmakidis"
+      ],
+      "abstract": "Spatial dispersion is usually expected to vanish as the hydrodynamic velocity $β\\to 0$. Here, we show that in photonic crystals of magnetized semiconductor cylinders, chiral edge modes couple to rod-confined longitudinal plasmons at a local rate scaling as $β$ while the radial return time grows as $1/β$. In lossless arrays, coherent echoes cancel $β$ and yield a finite asymptotic slow-light floor up to $8.6\\times$ slowdown as $β\\to 0$. We further show across square and triangular lattices that when collisions or radius disorder suppress echoes, the same local coupling sets the excess attenuation.",
+      "initial_submission_date": "2026-12-30T11:19:55Z",
+      "latest_update_date": "2026-12-30T11:19:55Z",
+      "categories": [
+        "physics.optics"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.48253v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.48253v1",
+      "versions_seen": [
+        "2612.48253v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-31T11:52:38.077641+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077641+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.47876",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.47876v1",
+      "title": "Quantum hyperspin Hall insulator",
+      "authors": [
+        "Yang Liu",
+        "Cong Yang",
+        "Shihao Zhang"
+      ],
+      "abstract": "Altermagnets are compensated magnets whose bands are spin split although the net magnetization vanishes. The topological phases proposed for them rely on a conserved spin component that spin-orbit coupling destroys. In a hyperspin altermagnet the conserved quantity is instead a hyperspin, the direct sum of the spin operators of the two magnetic subsystems. It labels the bands much as a spin does, while the physical spin precesses and is not quantized. We show that the four-band Hamiltonian splits, for arbitrary hoppings, into two two-level blocks labelled by the hyperspin projection. The Berry curvature of each block follows in closed form from a single unit vector, and an antiunitary operation squaring to minus one forces the two blocks to carry opposite Chern numbers while protecting a $\\mathbb{Z}_2$ invariant. The charge Hall conductance, being the sum of the two Chern numbers, vanishes identically. The difference, the hyperspin Chern number, quantizes a magnetic moment current and, at a termination that preserves the symmetry, produces a helical edge with conductance $2e^{2}/h$. For a minimal square-lattice model the phase boundary is obtained in closed form. The mechanism requires only a coplanar noncollinear magnet with a conserved hyperspin, which makes the topological phase accessible in a broad class of compensated magnets.",
+      "initial_submission_date": "2026-12-30T06:50:12Z",
+      "latest_update_date": "2026-12-30T06:50:12Z",
+      "categories": [
+        "cond-mat.mes-hall",
+        "cond-mat.mtrl-sci"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.47876v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47876v1",
+      "versions_seen": [
+        "2612.47876v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-31T11:52:38.077643+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077643+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
+    {
+      "base_arxiv_id": "2612.47741",
+      "current_version": 1,
+      "versioned_arxiv_id": "2612.47741v1",
+      "title": "Quantized Cubic Invariant of Nonlinear Magnetoelectric Conductivity in Weyl Metals",
+      "authors": [
+        "Fuming Xu",
+        "Longjun Xiang",
+        "Baigeng Wang",
+        "Jian Wang"
+      ],
+      "abstract": "Topological quantization of nonlinear conductivity in metals remains a rare phenomenon. Here, we uncover a quantized cubic invariant of nonlinear magnetoelectric conductivity arising from Zeeman quantum geometry in Weyl metals. The underlying current is quadratic in a dc electric field and linear in an oscillating magnetic field. For Weyl nodes with radial spin textures, a contraction of the conductivity tensor measures the quantized monopole flux associated with the anomalous Zeeman quantum metric. Remarkably, for an isolated, untilted physical-spin Weyl cone, the cubic invariant recovers its topological charge independently of the band velocities, even when this flux vanishes. The invariant vanishes for an orbital Weyl crossing between states of identical spin. This spin selectivity enables bulk quantization in a chiral lattice containing two Weyl nodes of opposite charges, as demonstrated in the small-pocket limit. Our findings establish nonlinear electrical transport as a probe of both Weyl topology and physical-spin geometry.",
+      "initial_submission_date": "2026-12-30T04:36:10Z",
+      "latest_update_date": "2026-12-30T04:36:10Z",
+      "categories": [
+        "cond-mat.mes-hall"
+      ],
+      "abstract_url": "https://arxiv.org/abs/2612.47741v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.47741v1",
+      "versions_seen": [
+        "2612.47741v1"
+      ],
+      "preliminary_include": false,
+      "preliminary_research_type": "Unclassified",
+      "preliminary_paper_nature": "Original research",
+      "detected_materials_or_systems": [],
+      "detected_experimental_methods": [],
+      "detected_computational_methods": [],
+      "detected_physical_properties": [],
+      "matched_keywords": [],
+      "classification_evidence": {
+        "primary_terms": [],
+        "related_terms": [],
+        "author_experimental_actions": [],
+        "author_computational_actions": [],
+        "false_positive_terms": [],
+        "lattice_anchors": []
+      },
+      "first_seen_at": "2026-12-31T11:52:38.077646+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077646+00:00",
+      "ai_decision": null,
+      "ai_fingerprint": null
+    },
     {
       "base_arxiv_id": "2612.46932",
       "current_version": 1,
@@ -41,7 +305,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-30T11:30:24.303180+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303180+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077658+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -87,7 +351,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-30T11:30:24.303211+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303211+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077664+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -134,7 +398,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-30T11:30:24.303216+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303216+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077670+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -199,7 +463,7 @@
         ]
       },
       "first_seen_at": "2026-12-30T11:30:24.303219+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303219+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077676+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -244,7 +508,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-30T11:30:24.303222+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303222+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077680+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -293,7 +557,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-30T11:30:24.303225+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303225+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077684+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -336,7 +600,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-25T11:17:59.113960+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303241+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077688+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -395,7 +659,7 @@
         ]
       },
       "first_seen_at": "2026-12-24T11:08:18.347989+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303251+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077692+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -445,7 +709,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-29T11:57:43.109537+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303257+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077696+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -500,7 +764,7 @@
         ]
       },
       "first_seen_at": "2026-12-29T11:57:43.109542+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303262+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077701+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -545,7 +809,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-29T11:57:43.109546+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303266+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077705+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -588,7 +852,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-29T11:57:43.109548+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303270+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077708+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -691,7 +955,7 @@
         ]
       },
       "first_seen_at": "2026-12-25T11:17:59.113956+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303274+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077712+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -734,7 +998,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-24T11:08:18.347949+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303277+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077716+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -778,7 +1042,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-24T11:08:18.347985+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303281+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077719+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -835,7 +1099,7 @@
         ]
       },
       "first_seen_at": "2026-12-24T11:08:18.347992+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303284+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077723+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -876,7 +1140,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-24T11:08:18.347994+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303288+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077727+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -919,7 +1183,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-24T11:08:18.347996+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303292+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077731+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -960,7 +1224,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-24T11:08:18.347998+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303297+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077734+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1009,7 +1273,7 @@
         ]
       },
       "first_seen_at": "2026-12-23T11:07:37.714379+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303300+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077737+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1052,7 +1316,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-23T11:07:37.714410+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303303+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077741+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1106,7 +1370,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-23T11:07:37.714415+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303307+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077747+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1155,7 +1419,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-23T11:07:37.714417+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303310+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077751+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1204,7 +1468,7 @@
         ]
       },
       "first_seen_at": "2026-12-23T11:07:37.714420+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303313+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077755+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1247,7 +1511,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-23T11:07:37.714422+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303317+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077758+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1296,7 +1560,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-24T11:08:18.348036+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303320+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077762+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1339,7 +1603,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-23T11:07:37.714424+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303324+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077766+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1381,7 +1645,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-23T11:07:37.714426+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303327+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077769+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1470,7 +1734,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-22T10:58:03.269950+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303331+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077774+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1516,7 +1780,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-22T10:58:03.269958+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303334+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077777+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1562,7 +1826,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-22T10:58:03.269963+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303338+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077781+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1616,7 +1880,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-22T10:58:03.269966+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303343+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077784+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1658,7 +1922,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-22T10:58:03.269968+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303347+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077788+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1705,7 +1969,7 @@
         ]
       },
       "first_seen_at": "2026-12-21T11:28:15.882036+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303350+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077792+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1750,7 +2014,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-21T11:28:15.882062+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303354+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077795+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1798,7 +2062,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-21T11:28:15.882067+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303357+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077798+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1854,7 +2118,7 @@
         ]
       },
       "first_seen_at": "2026-12-21T11:28:15.882071+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303360+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077802+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1905,7 +2169,7 @@
         ]
       },
       "first_seen_at": "2026-12-21T11:28:15.882074+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303364+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077806+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -1955,7 +2219,7 @@
         ]
       },
       "first_seen_at": "2026-12-21T11:28:15.882077+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303367+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077809+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -2000,7 +2264,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-21T11:28:15.882080+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303370+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077812+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -2067,7 +2331,7 @@
         ]
       },
       "first_seen_at": "2026-12-18T10:16:59.917820+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303373+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077816+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -2113,7 +2377,7 @@
         "lattice_anchors": []
       },
       "first_seen_at": "2026-12-18T10:16:59.917847+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303377+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077820+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
@@ -2169,7 +2433,7 @@
         ]
       },
       "first_seen_at": "2026-12-18T10:16:59.917851+00:00",
-      "last_seen_at": "2026-12-30T11:30:24.303380+00:00",
+      "last_seen_at": "2026-12-31T11:52:38.077824+00:00",
       "ai_decision": null,
       "ai_fingerprint": null
     },
